@@ -9,7 +9,9 @@ module Messages.Comp.Dropzone exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -53,4 +55,25 @@ fr =
     , selectInfo =
         "Choisir un fichier (pdf, docx, txt, html, ...)."
             ++ "Les archives (zip et eml) seront extraites."
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , dropFilesHere = "ここにファイルをドロップ"
+    , or = "または"
+    , selectInfo = "文書ファイル（pdf, docx, txt, html, …）を選択してください。 "
+            ++ "Archives (zip and eml) are extracted."
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , dropFilesHere = "Solte os arquivos aqui"
+    , or = "Ou"
+    , selectInfo =
+        "Escolha arquivos de documento (pdf, docx, txt, html, …). Arquivos (zip e eml) serão extraídos."
+            ++ "Archives (zip and eml) are extracted."
     }

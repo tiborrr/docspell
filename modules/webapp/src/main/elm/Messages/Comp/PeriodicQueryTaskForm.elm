@@ -9,7 +9,9 @@ module Messages.Comp.PeriodicQueryTaskForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -150,4 +152,72 @@ fr tz =
     , messageContentLabel = "Début du message"
     , messageContentInfo = "Texte ajouté au message généré"
     , messageContentPlaceholder = "Bonjour, docspell vous informe de l'arrivée de nouveaux documents."
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , calEventInput = Messages.Comp.CalEventInput.ja tz
+    , channelForm = Messages.Comp.ChannelForm.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , bookmarkDropdown = Messages.Comp.BookmarkDropdown.ja
+    , channelRef = Messages.Comp.ChannelRefInput.ja
+    , reallyDeleteTask = "この通知タスクを本当に削除しますか？"
+    , startOnce = "一度だけ実行"
+    , startTaskNow = "このタスクを今すぐ開始"
+    , deleteThisTask = "このタスクを削除"
+    , enableDisable = "このタスクを有効または無効にします。"
+    , summary = "概要"
+    , summaryInfo = "表示用の人間が読める名前"
+    , schedule = "スケジュール"
+    , scheduleClickForHelp = "ヘルプはこちらをクリック"
+    , scheduleInfo =
+        "このタスクを実行する頻度と時間を指定します。 "
+            ++ "英語の3文字の曜日を使用します。単一の値、または "
+            ++ "リスト（例：1,2,3）、範囲（例：1..3）、または「*」（すべてを意味する） "
+            ++ "各パートに対して許可されます。"
+    , invalidCalEvent = "カレンダーイベントが無効です。"
+    , queryLabel = "クエリ"
+    , channelRequired = "有効なチャンネルを指定してください。"
+    , queryStringRequired = "クエリ文字列またはブックマークを入力してください"
+    , channelHeader = "チャンネル"
+    , messageContentTitle = "メッセージをカスタマイズ"
+    , messageContentLabel = "メッセージの冒頭"
+    , messageContentInfo = "生成されるメッセージの先頭に追加するテキストを入力してください。"
+    , messageContentPlaceholder = "Docspellから新しいアイテムに関するお知らせです …"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , calEventInput = Messages.Comp.CalEventInput.pt tz
+    , channelForm = Messages.Comp.ChannelForm.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , bookmarkDropdown = Messages.Comp.BookmarkDropdown.pt
+    , channelRef = Messages.Comp.ChannelRefInput.pt
+    , reallyDeleteTask = "Deseja realmente excluir esta tarefa de notificação?"
+    , startOnce = "Executar uma vez"
+    , startTaskNow = "Executar esta tarefa agora"
+    , deleteThisTask = "Excluir esta tarefa"
+    , enableDisable = "Ative ou desative esta tarefa."
+    , summary = "Resumo"
+    , summaryInfo = "Um nome legível para exibição"
+    , schedule = "Agendamento"
+    , scheduleClickForHelp = "Clique aqui para obter ajuda"
+    , scheduleInfo =
+        "Especifique a frequência e quando esta tarefa deve ser executada. "
+            ++ "Use English 3-letter weekdays. Either a single value, "
+            ++ "a list (ex. 1,2,3), a range (ex. 1..3) or a '*' (meaning all) "
+            ++ "is allowed for each part."
+    , invalidCalEvent = "O evento de calendário não é válido."
+    , queryLabel = "Consulta"
+    , channelRequired = "Um canal válido deve ser informado."
+    , queryStringRequired = "Uma consulta de busca e/ou marcador deve ser informado"
+    , channelHeader = "Canais"
+    , messageContentTitle = "Personalizar mensagem"
+    , messageContentLabel = "Início da mensagem"
+    , messageContentInfo = "Insira o texto que será adicionado ao início da mensagem gerada."
+    , messageContentPlaceholder = "Olá, aqui é o Docspell informando sobre novos itens …"
     }

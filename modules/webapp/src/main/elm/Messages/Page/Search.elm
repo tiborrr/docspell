@@ -9,7 +9,9 @@ module Messages.Page.Search exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -263,4 +265,126 @@ fr tz =
     , linkItemsHeader = "Lier des documents"
     , downloadAll = "Télécharger tout"
     , downloadAllQueryNeeded = "Tout ne peut pas être téléchargé, il faut chercher quelque chose."
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , itemCardList = Messages.Comp.ItemCardList.ja tz
+    , searchStatsView = Messages.Comp.SearchStatsView.ja
+    , sideMenu = Messages.Page.SearchSideMenu.ja
+    , itemMerge = Messages.Comp.ItemMerge.ja tz
+    , publishItems = Messages.Comp.PublishItems.ja tz
+    , bookmarkManage = Messages.Comp.BookmarkQueryManage.ja
+    , downloadAllComp = Messages.Comp.DownloadAll.ja
+    , contentSearch = "内容検索…"
+    , searchInNames = "名前から検索…"
+    , selectModeTitle = "モードを選択"
+    , fullHeightPreviewTitle = "全画面プレビュー"
+    , fullWidthPreviewTitle = "横幅最大プレビュー"
+    , powerSearchPlaceholder = "検索クエリ …"
+    , reallyReprocessQuestion = "選択したすべてのアイテムを再処理しますか？未確認のアイテムのメタデータが変更される可能性があります。"
+    , reallyDeleteQuestion = "選択したすべてのアイテムを本当に削除しますか？"
+    , reallyRestoreQuestion = "選択したすべてのアイテムを本当に復元しますか？"
+    , editSelectedItems = \n -> "編集 " ++ String.fromInt n ++ " 選択済みアイテム"
+    , reprocessSelectedItems = \n -> "再処理 " ++ String.fromInt n ++ " 選択済みアイテム"
+    , deleteSelectedItems = \n -> "削除 " ++ String.fromInt n ++ " 選択済みアイテム"
+    , undeleteSelectedItems = \n -> "復元 " ++ String.fromInt n ++ " 選択済みアイテム"
+    , selectAllVisible = "表示されているものをすべて選択"
+    , selectNone = "なしを選択"
+    , resetSearchForm = "検索フォームをリセット"
+    , exitSelectMode = "選択モードを終了"
+    , mergeItemsTitle = \n -> "マージ " ++ String.fromInt n ++ " 選択済みアイテム"
+    , publishItemsTitle = \n -> "公開 " ++ String.fromInt n ++ " 選択済みアイテム"
+    , publishCurrentQueryTitle = "現在の結果を公開"
+    , shareResults = "共有結果"
+    , nothingSelectedToShare = "すべてを共有することはできません。条件を指定してください。"
+    , loadMore = "さらに読み込む…"
+    , thatsAll = "以上です"
+    , showItemGroups = "月ごとにグループ化"
+    , listView = "リスト表示"
+    , tileView = "タイル表示"
+    , expandCollapseRows = "すべて展開/折りたたみ"
+    , bookmarkQuery = "クエリをブックマーク"
+    , nothingToBookmark = "ブックマークする項目が選択されていません"
+    , submitMerge = "マージ"
+    , mergeInfoText = "アイテムをマージする場合、リストの最初のアイテムがターゲットとなります。その他のすべてのアイテムのメタデータはターゲットアイテムにコピーされます。単一の値のプロパティ（対応者など）については、まだ設定されていない場合のみ上書きされます。タグ、カスタムフィールド、添付ファイルは追加されます。アイテムはドラッグ&ドロップで並べ替えることができます。"
+    , mergeDeleteWarn = "マージに成功すると、最初の項目以外のすべてが削除されることに注意してください！"
+    , submitMergeTitle = "今すぐドキュメントをマージします"
+    , cancelMergeTitle = "ビュー選択に戻る"
+    , mergeSuccessful = "アイテムを正常に統合しました"
+    , mergeInProcess = "アイテムを統合中 …"
+    , linkItemsTitle = \n -> "リンク " ++ String.fromInt n ++ " アイテム"
+    , linkItemsMessage = "リストには少なくとも2つのアイテムが必要です。最初のものが対象アイテムとなり、残りのすべてがその関連アイテムリストに追加されます。"
+    , submitLinkItems = "リンク"
+    , submitLinkItemsTitle = ""
+    , cancelLinkItemsTitle = ""
+    , linkItemsSuccessful = "アイテムのリンクに成功しました"
+    , linkItemsInProcess = "アイテムをリンク中 ..."
+    , mergeHeader = "アイテムをマージ"
+    , linkItemsHeader = "アイテムをリンク"
+    , downloadAll = "すべてダウンロード"
+    , downloadAllQueryNeeded = "ダウンロード対象を絞り込むための条件を適用します。"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , itemCardList = Messages.Comp.ItemCardList.pt tz
+    , searchStatsView = Messages.Comp.SearchStatsView.pt
+    , sideMenu = Messages.Page.SearchSideMenu.pt
+    , itemMerge = Messages.Comp.ItemMerge.pt tz
+    , publishItems = Messages.Comp.PublishItems.pt tz
+    , bookmarkManage = Messages.Comp.BookmarkQueryManage.pt
+    , downloadAllComp = Messages.Comp.DownloadAll.pt
+    , contentSearch = "Pesquisar no conteúdo…"
+    , searchInNames = "Pesquisar nos nomes…"
+    , selectModeTitle = "Modo de seleção"
+    , fullHeightPreviewTitle = "Pré-visualização em altura total"
+    , fullWidthPreviewTitle = "Pré-visualização em largura total"
+    , powerSearchPlaceholder = "Consulta de busca …"
+    , reallyReprocessQuestion = "Deseja realmente reprocessar todos os itens selecionados? Os metadados de itens não confirmados podem mudar."
+    , reallyDeleteQuestion = "Deseja realmente excluir todos os itens selecionados?"
+    , reallyRestoreQuestion = "Deseja realmente restaurar todos os itens selecionados?"
+    , editSelectedItems = \n -> "Editar " ++ String.fromInt n ++ " itens selecionados"
+    , reprocessSelectedItems = \n -> "Reprocessar " ++ String.fromInt n ++ " itens selecionados"
+    , deleteSelectedItems = \n -> "Deletar " ++ String.fromInt n ++ " itens selecionados"
+    , undeleteSelectedItems = \n -> "Restaurar " ++ String.fromInt n ++ " itens selecionados"
+    , selectAllVisible = "Selecionar todos os visíveis"
+    , selectNone = "Desmarcar todos"
+    , resetSearchForm = "Redefinir formulário de busca"
+    , exitSelectMode = "Sair do modo de seleção"
+    , mergeItemsTitle = \n -> "Mesclar " ++ String.fromInt n ++ " itens selecionados"
+    , publishItemsTitle = \n -> "Publicar " ++ String.fromInt n ++ " itens selecionados"
+    , publishCurrentQueryTitle = "Publicar resultados atuais"
+    , shareResults = "Compartilhar resultados"
+    , nothingSelectedToShare = "Não é possível compartilhar tudo. Você precisa aplicar alguns critérios."
+    , loadMore = "Carregar mais…"
+    , thatsAll = "Isso é tudo"
+    , showItemGroups = "Agrupar por mês"
+    , listView = "Visualização em lista"
+    , tileView = "Visualização em blocos"
+    , expandCollapseRows = "Expandir/Recolher tudo"
+    , bookmarkQuery = "Salvar consulta nos favoritos"
+    , nothingToBookmark = "Nada selecionado para salvar nos favoritos"
+    , submitMerge = "Mesclar"
+    , mergeInfoText = "Ao mesclar itens, o primeiro item da lista atua como destino. Os metadados de todos os outros itens são copiados para o item de destino. Se a propriedade for um valor único (como correspondente), ela só será definida se ainda não estiver presente. Etiquetas, campos personalizados e anexos são adicionados. Os itens podem ser reordenados usando arrastar e soltar."
+    , mergeDeleteWarn = "Observe que todos os itens, exceto o primeiro, serão excluídos após uma mesclagem bem-sucedida!"
+    , submitMergeTitle = "Mesclar os documentos agora"
+    , cancelMergeTitle = "Voltar para a visualização de seleção"
+    , mergeSuccessful = "Itens mesclados com sucesso"
+    , mergeInProcess = "Mesclando itens…"
+    , linkItemsTitle = \n -> "Link " ++ String.fromInt n ++ " items"
+    , linkItemsMessage = "A lista precisa ter pelo menos 2 itens. O primeiro será o item de destino e todos os demais serão adicionados à sua lista de itens relacionados."
+    , submitLinkItems = "Vincular"
+    , submitLinkItemsTitle = "Vincular itens agora"
+    , cancelLinkItemsTitle = "Voltar para a visualização de seleção"
+    , linkItemsSuccessful = "Itens vinculados com sucesso"
+    , linkItemsInProcess = "Vinculando itens..."
+    , mergeHeader = "Mesclar itens"
+    , linkItemsHeader = "Vincular itens"
+    , downloadAll = "Baixar tudo"
+    , downloadAllQueryNeeded = "Aplique um critério para reduzir o que baixar."
     }

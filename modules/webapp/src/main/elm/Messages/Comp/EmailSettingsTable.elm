@@ -9,7 +9,9 @@ module Messages.Comp.EmailSettingsTable exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -42,5 +44,21 @@ fr : Texts
 fr =
     { basics = Messages.Basics.fr
     , hostPort = "Hôte/Port"
+    , from = "De"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , hostPort = "ホスト/ポート"
+    , from = "送信元"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , hostPort = "Host/Porta"
     , from = "De"
     }

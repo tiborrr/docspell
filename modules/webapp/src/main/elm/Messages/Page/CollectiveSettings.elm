@@ -9,7 +9,9 @@ module Messages.Page.CollectiveSettings exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -98,4 +100,44 @@ fr tz =
     , size = "Taille"
     , items = "Documents"
     , submitSuccessful = "Configuration sauvegardée."
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , userManage = Messages.Comp.UserManage.ja tz
+    , collectiveSettingsForm = Messages.Comp.CollectiveSettingsForm.ja tz
+    , sourceManage = Messages.Comp.SourceManage.ja
+    , shareManage = Messages.Comp.ShareManage.ja tz
+    , httpError = Messages.Comp.HttpError.ja
+    , collectiveSettings = "コレクション設定"
+    , insights = "インサイト"
+    , settings = "設定"
+    , users = "ユーザー"
+    , user = "ユーザー"
+    , collective = "コレクション"
+    , size = "サイズ"
+    , items = "アイテム"
+    , submitSuccessful = "設定を保存しました。"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , userManage = Messages.Comp.UserManage.pt tz
+    , collectiveSettingsForm = Messages.Comp.CollectiveSettingsForm.pt tz
+    , sourceManage = Messages.Comp.SourceManage.pt
+    , shareManage = Messages.Comp.ShareManage.pt tz
+    , httpError = Messages.Comp.HttpError.pt
+    , collectiveSettings = "Configurações do Coletivo"
+    , insights = "Insights"
+    , settings = "Configurações"
+    , users = "Usuários"
+    , user = "Usuário"
+    , collective = "Coletivo"
+    , size = "Tamanho"
+    , items = "Itens"
+    , submitSuccessful = "Configurações salvas."
     }

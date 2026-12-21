@@ -9,7 +9,9 @@ module Messages.Comp.DetailEdit exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -94,4 +96,42 @@ fr =
     , addOrgHeader = "Ajouter une organisation"
     , addEquipmentHeader = "Ajouter un équipement"
     , addCustomFieldHeader = "Ajouter un champs personnalisé"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , tagForm = Messages.Comp.TagForm.ja
+    , personForm = Messages.Comp.PersonForm.ja
+    , orgForm = Messages.Comp.OrgForm.ja
+    , equipmentForm = Messages.Comp.EquipmentForm.ja
+    , customFieldForm = Messages.Comp.CustomFieldForm.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , submitSuccessful = "保存に成功しました。"
+    , missingRequiredFields = "必須項目を入力してください。"
+    , addTagHeader = "タグを追加"
+    , addPersonHeader = "人物を追加"
+    , addOrgHeader = "組織を追加"
+    , addEquipmentHeader = "機器を追加"
+    , addCustomFieldHeader = "カスタムフィールドを追加"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , tagForm = Messages.Comp.TagForm.pt
+    , personForm = Messages.Comp.PersonForm.pt
+    , orgForm = Messages.Comp.OrgForm.pt
+    , equipmentForm = Messages.Comp.EquipmentForm.pt
+    , customFieldForm = Messages.Comp.CustomFieldForm.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , submitSuccessful = "Salvo com sucesso."
+    , missingRequiredFields = "Por favor, preencha os campos obrigatórios."
+    , addTagHeader = "Adicionar etiqueta"
+    , addPersonHeader = "Adicionar pessoa"
+    , addOrgHeader = "Adicionar organização"
+    , addEquipmentHeader = "Adicionar equipamento"
+    , addCustomFieldHeader = "Adicionar campo personalizado"
     }

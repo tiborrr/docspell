@@ -9,7 +9,9 @@ module Messages.Comp.AddonArchiveTable exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -39,4 +41,18 @@ fr : Texts
 fr =
     { basics = Messages.Basics.fr
     , version = "Version"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , version = "バージョン"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , version = "Versão"
     }

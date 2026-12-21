@@ -8,7 +8,9 @@
 module Messages.Data.ContactType exposing
     ( de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.ContactType exposing (ContactType(..))
@@ -69,3 +71,41 @@ fr ct =
 
         Website ->
             "Web"
+
+
+ja : ContactType -> String
+ja ct =
+    case ct of
+        Phone ->
+            "電話"
+
+        Mobile ->
+            "モバイル"
+
+        Fax ->
+            "ファックス"
+
+        Email ->
+            "メール"
+
+        Website ->
+            "ウェブサイト"
+
+
+pt : ContactType -> String
+pt ct =
+    case ct of
+        Phone ->
+            "Telefone"
+
+        Mobile ->
+            "Celular"
+
+        Fax ->
+            "Fax"
+
+        Email ->
+            "E-mail"
+
+        Website ->
+            "Website"

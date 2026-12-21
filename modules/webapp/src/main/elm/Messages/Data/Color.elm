@@ -8,7 +8,9 @@
 module Messages.Data.Color exposing
     ( de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.Color exposing (Color(..))
@@ -141,3 +143,89 @@ fr color =
 
         Black ->
             "Noir"
+
+
+ja : Color -> String
+ja color =
+    case color of
+        Red ->
+            "赤"
+
+        Orange ->
+            "オレンジ"
+
+        Yellow ->
+            "黄色"
+
+        Olive ->
+            "オリーブ"
+
+        Green ->
+            "緑"
+
+        Teal ->
+            "ティール"
+
+        Blue ->
+            "青"
+
+        Violet ->
+            "バイオレット"
+
+        Purple ->
+            "紫"
+
+        Pink ->
+            "ピンク"
+
+        Brown ->
+            "茶色"
+
+        Grey ->
+            "グレー"
+
+        Black ->
+            "黒"
+
+
+pt : Color -> String
+pt color =
+    case color of
+        Red ->
+            "Vermelho"
+
+        Orange ->
+            "Laranja"
+
+        Yellow ->
+            "Amarelo"
+
+        Olive ->
+            "Oliva"
+
+        Green ->
+            "Verde"
+
+        Teal ->
+            "Azul-petróleo"
+
+        Blue ->
+            "Azul"
+
+        Violet ->
+            "Violeta"
+
+        Purple ->
+            "Roxo"
+
+        Pink ->
+            "Rosa"
+
+        Brown ->
+            "Marrom"
+
+        Grey ->
+            "Cinza"
+
+        Black ->
+            "Preto"

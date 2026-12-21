@@ -9,7 +9,9 @@ module Messages.Page.Queue exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -124,4 +126,58 @@ fr tz =
     , prio = "Prio"
     , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.French tz
     , sidebarTitle = "En cours"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , currentlyRunning = "実行中"
+    , queue = "ジョブ"
+    , waiting = "待機中"
+    , errored = "エラー"
+    , success = "成功"
+    , cancelled = "キャンセル済み"
+    , noJobsRunning = "現在実行中のジョブはありません。"
+    , noJobsDisplay = "表示するジョブはありません。"
+    , noJobsWaiting = "待機中のジョブはありません。"
+    , noJobsFailed = "表示する失敗したジョブはありません。"
+    , noJobsSuccess = "成功したジョブはありません。"
+    , noJobsCancelled = "表示するキャンセルされたジョブはありません。"
+    , deleteThisJob = "このジョブをキャンセル/削除しますか？"
+    , showLog = "ログを表示"
+    , remove = "削除"
+    , retries = "再試行回数"
+    , changePriority = "このジョブの優先度を変更"
+    , prio = "優先度"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Japanese tz
+    , sidebarTitle = "処理中"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , currentlyRunning = "Em execução"
+    , queue = "Tarefas"
+    , waiting = "Em espera"
+    , errored = "Com erro"
+    , success = "Com sucesso"
+    , cancelled = "Canceladas"
+    , noJobsRunning = "Nenhuma tarefa em execução no momento."
+    , noJobsDisplay = "Nenhuma tarefa para exibir."
+    , noJobsWaiting = "Nenhuma tarefa em espera."
+    , noJobsFailed = "Nenhuma tarefa com falha para exibir."
+    , noJobsSuccess = "Nenhuma tarefa concluída com sucesso para exibir."
+    , noJobsCancelled = "Nenhuma tarefa cancelada para exibir."
+    , deleteThisJob = "Cancelar/Excluir esta tarefa?"
+    , showLog = "Exibir log"
+    , remove = "Remover"
+    , retries = "Tentativas"
+    , changePriority = "Alterar prioridade desta tarefa"
+    , prio = "Prioridade"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Portuguese tz
+    , sidebarTitle = "Processamento"
     }

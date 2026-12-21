@@ -9,7 +9,9 @@ module Messages.Comp.ItemDetail.SingleAttachment exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -97,4 +99,46 @@ fr tz =
     , exitSelectMode = "Quitter le mode sélection"
     , deleteAttachments = "Supprimer les pièces-jointes"
     , showQrCode = "Afficher l'URL en QR code"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { attachmentMeta = Messages.Comp.AttachmentMeta.ja tz
+    , confirmModal = Messages.Comp.ItemDetail.ConfirmModal.ja
+    , noName = "名前なし"
+    , openFileInNewTab = "新しいタブでファイルを開く"
+    , downloadFile = "ファイルをダウンロード"
+    , renameFile = "ファイル名を変更"
+    , downloadOriginalArchiveFile = "オリジナルアーカイブをダウンロード"
+    , originalFile = "元のファイル"
+    , renderPdfByBrowser = "ブラウザでPDFをレンダリング"
+    , viewExtractedData = "抽出データの表示"
+    , reprocessFile = "このファイルを再処理"
+    , deleteThisFile = "このファイルを削除"
+    , selectModeTitle = "モードを選択"
+    , exitSelectMode = "選択モードを終了"
+    , deleteAttachments = "添付ファイルを削除"
+    , showQrCode = "URLをQRコードで表示"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { attachmentMeta = Messages.Comp.AttachmentMeta.pt tz
+    , confirmModal = Messages.Comp.ItemDetail.ConfirmModal.pt
+    , noName = "Sem nome"
+    , openFileInNewTab = "Abrir arquivo em nova aba"
+    , downloadFile = "Baixar arquivo"
+    , renameFile = "Renomear arquivo"
+    , downloadOriginalArchiveFile = "Baixar arquivo compactado original"
+    , originalFile = "Arquivo original"
+    , renderPdfByBrowser = "Renderizar PDF no navegador"
+    , viewExtractedData = "Ver dados extraídos"
+    , reprocessFile = "Reprocessar este arquivo"
+    , deleteThisFile = "Excluir este arquivo"
+    , selectModeTitle = "Modo de seleção"
+    , exitSelectMode = "Sair do modo de seleção"
+    , deleteAttachments = "Excluir anexos"
+    , showQrCode = "Exibir URL como código QR"
     }

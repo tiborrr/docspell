@@ -9,7 +9,9 @@ module Messages.Comp.UiSettingsForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.Color exposing (Color)
@@ -287,4 +289,155 @@ si organisation est absente et enfin `-` si les 2 sont absentes.
 """
     , pdfMode = Messages.Data.PdfMode.fr
     , resetLabel = "Remise à zéro"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , general = "全般"
+    , showSideMenuByDefault = "サイドメニューをデフォルトで表示"
+    , uiLanguage = "UI 言語"
+    , itemSearch = "アイテム検索"
+    , maxResultsPerPageInfo =
+        \max ->
+            "Maximum results in one page when searching items. At most "
+                ++ String.fromInt max
+                ++ "."
+    , maxResultsPerPage = "ページあたりの件数"
+    , showBasicSearchStatsByDefault = "基本検索統計をデフォルトで表示"
+    , enablePowerSearch = "パワーユーザー用検索バーを有効にする"
+    , itemCards = "アイテムカード"
+    , maxNoteSize = "最大ノートの長さ"
+    , maxNoteSizeInfo =
+        \max ->
+            "Maximum size of the item notes to display in card view. Between 0 - "
+                ++ String.fromInt max
+                ++ "."
+    , sizeOfItemPreview = "アイテムプレビューのサイズ"
+    , cardTitlePattern = "カードタイトルのパターン"
+    , togglePatternHelpText = "パターンのヘルプテキストを切り替え"
+    , cardSubtitlePattern = "カードサブタイトルのパターン"
+    , searchMenu = "検索メニュー"
+    , searchMenuTagCount = "検索メニュー内のタグ数"
+    , searchMenuTagCountInfo = "検索メニューに一度に表示するタグの数です。それ以外は展開して表示されます。すべて常に表示する場合は0を使用してください。"
+    , searchMenuCatCount = "検索メニューのカテゴリ数"
+    , searchMenuCatCountInfo = "検索メニューに同時に表示するカテゴリ数です。それ以外は展開して表示されます。0を指定すると常にすべてを表示します。"
+    , searchMenuFolderCount = "検索メニューのフォルダ数"
+    , searchMenuFolderCountInfo = "検索メニューに同時に表示するフォルダ数です。その他のフォルダは展開して表示されます。0を指定すると常にすべてを表示します。"
+    , itemDetail = "アイテム詳細"
+    , browserNativePdfView = "ブラウザ標準のPDFプレビュー"
+    , keyboardShortcutLabel = "ナビゲーションにはキーボードショートカットを使用し、編集メニューを開いた状態で確定または取消を行ってください。"
+    , tagCategoryColors = "タグカテゴリの色"
+    , colorLabel = Messages.Data.Color.ja
+    , chooseTagColorLabel = "タグカテゴリの色を選択"
+    , tagColorDescription = "タグはカテゴリに基づいて異なる表示になる場合があります。"
+    , fields = "フィールド"
+    , fieldsInfo = "検索および編集メニューに表示するフィールドを選択します。"
+    , fieldLabel = Messages.Data.Fields.ja
+    , templateHelpMessage =
+        """
+A pattern allows to customize the title and subtitle of each card.
+Variables expressions are enclosed in `{{` and `}}`, other text is
+used as-is. The following variables are available:
+
+- `{{name}}` the item name
+- `{{source}}` the source the item was created from
+- `{{folder}}` the items folder
+- `{{corrOrg}}` the correspondent organization
+- `{{corrPerson}}` the correspondent person
+- `{{correspondent}}` both organization and person separated by a comma
+- `{{concPerson}}` the concerning person
+- `{{concEquip}}` the concerning equipment
+- `{{concerning}}` both person and equipment separated by a comma
+- `{{fileCount}}` the number of attachments of this item
+- `{{dateLong}}` the item date as full formatted date
+- `{{dateShort}}` the item date as short formatted date (yyyy/mm/dd)
+- `{{dueDateLong}}` the item due date as full formatted date
+- `{{dueDateShort}}` the item due date as short formatted date (yyyy/mm/dd)
+- `{{direction}}` the items direction values as string
+
+If some variable is not present, an empty string is rendered. You can
+combine multiple variables with `|` to use the first non-empty one,
+for example `{{corrOrg|corrPerson|-}}` would render the organization
+and if that is not present the person. If both are absent a dash `-`
+is rendered.
+"""
+    , pdfMode = Messages.Data.PdfMode.ja
+    , resetLabel = "リセット"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , general = "Geral"
+    , showSideMenuByDefault = "Exibir menu lateral por padrão"
+    , uiLanguage = "Idioma da interface"
+    , itemSearch = "Busca de itens"
+    , maxResultsPerPageInfo =
+        \max ->
+            "Resultados máximos em uma página ao buscar itens. No máximo "
+                ++ String.fromInt max
+                ++ "."
+    , maxResultsPerPage = "Tamanho da página"
+    , showBasicSearchStatsByDefault = "Exibir estatísticas básicas de busca por padrão"
+    , enablePowerSearch = "Habilitar barra de busca avançada"
+    , itemCards = "Cartões de itens"
+    , maxNoteSize = "Tamanho máx. da nota"
+    , maxNoteSizeInfo =
+        \max ->
+            "Tamanho máximo das notas do item para exibir na visualização em cartão. Entre 0 - "
+                ++ String.fromInt max
+                ++ "."
+    , sizeOfItemPreview = "Tamanho da prévia do item"
+    , cardTitlePattern = "Padrão do título do cartão"
+    , togglePatternHelpText = "Alternar texto de ajuda do padrão"
+    , cardSubtitlePattern = "Padrão do subtítulo do cartão"
+    , searchMenu = "Menu de busca"
+    , searchMenuTagCount = "Número de etiquetas no menu de busca"
+    , searchMenuTagCountInfo = "Quantas etiquetas exibir no menu de busca de uma só vez. Outras podem ser expandidas. Use 0 para sempre exibir todas."
+    , searchMenuCatCount = "Número de categorias no menu de busca"
+    , searchMenuCatCountInfo = "Quantas categorias exibir no menu de busca de uma só vez. Outras podem ser expandidas. Use 0 para sempre mostrar todas."
+    , searchMenuFolderCount = "Número de pastas no menu de busca"
+    , searchMenuFolderCountInfo = "Quantas pastas exibir no menu de busca de uma só vez. Outras pastas podem ser expandidas. Use 0 para sempre mostrar todas."
+    , itemDetail = "Detalhes do Item"
+    , browserNativePdfView = "Pré-visualização de PDF nativa do navegador"
+    , keyboardShortcutLabel = "Usar atalhos de teclado para navegação e confirmar/desconfirmar com o menu de edição aberto."
+    , tagCategoryColors = "Cores das categorias de etiquetas"
+    , colorLabel = Messages.Data.Color.pt
+    , chooseTagColorLabel = "Escolha a cor para as categorias de etiquetas"
+    , tagColorDescription = "As etiquetas podem ser representadas de forma diferente com base em sua categoria."
+    , fields = "Campos"
+    , fieldsInfo = "Escolha quais campos exibir nos menus de busca e edição."
+    , fieldLabel = Messages.Data.Fields.pt
+    , templateHelpMessage =
+        """
+Um padrão permite personalizar o título e o subtítulo de cada cartão.
+Expressões de variáveis são envolvidas por `{{` e `}}`, outros textos são
+usados como estão. As seguintes variáveis estão disponíveis:
+
+- `{{name}}` o nome do item
+- `{{source}}` a origem a partir da qual o item foi criado
+- `{{folder}}` a pasta do item
+- `{{corrOrg}}` a organização correspondente
+- `{{corrPerson}}` a pessoa correspondente
+- `{{correspondent}}` ambas a organização e a pessoa separadas por vírgula
+- `{{concPerson}}` a pessoa referente
+- `{{concEquip}}` o equipamento referente
+- `{{concerning}}` ambos a pessoa e o equipamento separados por vírgula
+- `{{fileCount}}` o número de anexos deste item
+- `{{dateLong}}` a data do item formatada por extenso
+- `{{dateShort}}` a data do item formatada de forma curta (aaaa/mm/dd)
+- `{{dueDateLong}}` a data de vencimento do item formatada por extenso
+- `{{dueDateShort}}` a data de vencimento do item formatada de forma curta (aaaa/mm/dd)
+- `{{direction}}` os valores de direção do item como texto
+
+Se alguma variável não estiver presente, uma string vazia é exibida. Você pode
+combinar múltiplas variáveis com `|` para usar a primeira não vazia, por exemplo 
+`{{corrOrg|corrPerson|-}}` exibirá a organização e, se ela não estiver presente,
+ a pessoa. Se ambas estiverem ausentes, um hífen `-` será exibido.
+"""
+    , pdfMode = Messages.Data.PdfMode.pt
+    , resetLabel = "Redefinir"
     }

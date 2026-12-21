@@ -8,7 +8,9 @@
 module Messages.Data.PdfMode exposing
     ( de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.Pdf exposing (PdfMode(..))
@@ -51,3 +53,29 @@ fr st =
 
         Server ->
             "Utiliser le mode compatibilité"
+
+
+ja : PdfMode -> String
+ja st =
+    case st of
+        Detect ->
+            "自動検出"
+
+        Native ->
+            "ブラウザ標準のPDFビューアを使用"
+
+        Server ->
+            "クロスブラウザ用のフォールバックを使用"
+
+
+pt : PdfMode -> String
+pt st =
+    case st of
+        Detect ->
+            "Detectar automaticamente"
+
+        Native ->
+            "Usar visualização de PDF nativa do navegador"
+
+        Server ->
+            "Usar fallback de compatibilidade"

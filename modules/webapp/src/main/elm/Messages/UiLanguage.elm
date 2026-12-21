@@ -18,6 +18,8 @@ type UiLanguage
     = English
     | German
     | French
+    | Japanese
+    | Portuguese
 
 
 all : List UiLanguage
@@ -25,4 +27,6 @@ all =
     [ English
     , German
     , French
+    , Japanese
+    , Portuguese
     ]

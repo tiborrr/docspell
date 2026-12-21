@@ -9,7 +9,9 @@ module Messages.Comp.ShareManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -118,4 +120,54 @@ fr tz =
     , sendViaMail = "Envoyer par E-Mail"
     , notOwnerInfo = "Seul l'utilisateur ayant créé ce partage peut modifier ses propiétés."
     , showOwningSharesOnly = "Montrer seulement mes partages"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , shareTable = Messages.Comp.ShareTable.ja tz
+    , shareForm = Messages.Comp.ShareForm.ja
+    , shareView = Messages.Comp.ShareView.ja tz
+    , shareMail = Messages.Comp.ShareMail.ja
+    , newShare = "新しい共有"
+    , copyToClipboard = "クリップボードにコピー"
+    , openInNewTab = "新しいタブ/ウィンドウで開く"
+    , publicUrl = "公開URL"
+    , reallyDeleteShare = "この共有を本当に削除しますか？"
+    , createNewShare = "新しい共有を作成"
+    , deleteThisShare = "この共有を削除"
+    , errorGeneratingQR = "QR Codeの生成エラー"
+    , correctFormErrors = "フォームの誤りを修正してください。"
+    , noName = "名前なし"
+    , shareInformation = "共有情報"
+    , sendViaMail = "E-Mailで送信"
+    , notOwnerInfo = "この共有を作成したユーザーのみが、そのプロパティを編集できます。"
+    , showOwningSharesOnly = "自分の共有のみを表示"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , shareTable = Messages.Comp.ShareTable.pt tz
+    , shareForm = Messages.Comp.ShareForm.pt
+    , shareView = Messages.Comp.ShareView.pt tz
+    , shareMail = Messages.Comp.ShareMail.pt
+    , newShare = "Novo compartilhamento"
+    , copyToClipboard = "Copiar para a área de transferência"
+    , openInNewTab = "Abrir em nova aba/janela"
+    , publicUrl = "URL pública"
+    , reallyDeleteShare = "Deseja realmente excluir este compartilhamento?"
+    , createNewShare = "Criar novo compartilhamento"
+    , deleteThisShare = "Excluir este compartilhamento"
+    , errorGeneratingQR = "Erro ao gerar código QR"
+    , correctFormErrors = "Por favor, corrija os erros no formulário."
+    , noName = "Sem nome"
+    , shareInformation = "Informações do compartilhamento"
+    , sendViaMail = "Enviar por e-mail"
+    , notOwnerInfo = "Apenas o usuário que criou este compartilhamento pode editar suas propriedades."
+    , showOwningSharesOnly = "Mostrar apenas meus compartilhamentos"
     }

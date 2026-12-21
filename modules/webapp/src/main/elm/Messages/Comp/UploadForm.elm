@@ -5,7 +5,8 @@
 -}
 
 
-module Messages.Comp.UploadForm exposing (Texts, de, fr, gb)
+module Messages.Comp.UploadForm exposing (Texts, de, fr
+    , ja, gb, pt)
 
 import Data.Language exposing (Language)
 import Messages.Basics
@@ -180,4 +181,92 @@ fr =
     , flattenArchives = "Décompresser les fichiers ZIP dans des documents séparés au lieu de créer un document avec plusieurs pièces jointes."
     , priority = "Priorité"
     , priorityInfo = "Ordre de priorité utilisé par le programmateur lors du traitement des fichiers envoyés."
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , dropzone = Messages.Comp.Dropzone.ja
+    , reset = "リセット"
+    , allFilesOneItem = "すべてのファイルが1つのアイテムとして扱われます"
+    , skipExistingFiles = "Docspellに既に存在するファイルはスキップします"
+    , processFiles = "ファイルを処理する"
+    , processFilesInfo =
+        "チェックを外すと、ファイルは変換・OCR・解析をせずにアイテムとして保存されます。"
+            ++ "下で無効にしない限り、アドオンは実行されます。ファイルの処理は、あとでアイテムから開始できます。"
+    , runAddons = "アドオンを実行する"
+    , runAddonsInfo =
+        "アップロード後に final-process-item のアドオンを実行します。アドオンはアップロード時のカスタムデータを使えます。"
+            ++ "「ファイルを処理する」と一緒にチェックを外すと、保存だけを行うアップロードになります。"
+    , language = "言語"
+    , languageInfo = "テキスト抽出および分析に使用されます。コレクションの "
+            ++ "指定しない場合は、コレクションの既定言語が使われます。"
+    , uploadErrorMessage = "一部のファイルのアップロード中にエラーが発生しました。"
+    , successBox =
+        { allFilesUploaded = "すべてのファイルをアップロードしました"
+        , line1 = "ファイルのアップロードが完了しました。 "
+                ++ "They are now being processed. Check the "
+        , itemsPage = "アイテムページ"
+        , line2 = " 後でファイルが届く場所です。または "
+        , processingPage = "処理ページ"
+        , line3 = " で現在の処理状況を確認してください。"
+        , storeOnlyLine1 =
+            "ファイルのアップロードが完了し、処理せずに保存しました。"
+        , storeOnlyLine2 = " で確認できます。"
+        , storeOnlyLine3 = ""
+        , resetLine1 = " をクリックして "
+        , reset = "リセット"
+        , resetLine2 = " 追加のファイルをアップロードします。"
+        }
+    , selectedFiles = "選択したファイル"
+    , languageLabel = Messages.Data.Language.ja
+    , flattenArchives = "zipファイルの内容を個別のアイテムとして展開します。複数の添付ファイルを含む単一のドキュメントとは異なります。"
+    , priority = "優先度"
+    , priorityInfo = "アップロードされたファイルの処理時にスケジューラーで使用される優先度です。"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , dropzone = Messages.Comp.Dropzone.pt
+    , reset = "Redefinir"
+    , allFilesOneItem = "Todos os arquivos são um único item"
+    , skipExistingFiles = "Ignorar arquivos já presentes no docspell"
+    , processFiles = "Processar arquivos"
+    , processFilesInfo =
+        "Se desmarcado, os arquivos são armazenados como itens sem conversão, OCR ou análise. "
+            ++ "Os addons ainda são executados, a menos que sejam desativados abaixo. O processamento dos arquivos pode ser iniciado depois a partir do item."
+    , runAddons = "Executar addons"
+    , runAddonsInfo =
+        "Executa os addons final-process-item após o envio. Os addons podem usar dados personalizados do envio. "
+            ++ "Desmarque junto com Processar arquivos para um envio apenas de armazenamento, sem nenhum processamento."
+    , language = "Idioma"
+    , languageInfo =
+        "Usado para extração de texto e análise. O idioma padrão "
+            ++ "do coletivo será usado se não for especificado aqui."
+    , uploadErrorMessage = "Ocorreram erros ao enviar alguns arquivos."
+    , successBox =
+        { allFilesUploaded = "Todos os arquivos foram enviados"
+        , line1 =
+            "Seus arquivos foram enviados com sucesso. "
+                ++ "Eles estão sendo processados agora. Verifique a "
+        , itemsPage = "Página de itens"
+        , line2 = " mais tarde, para onde os arquivos irão eventualmente. Ou vá para a "
+        , processingPage = "Página de processamento"
+        , line3 = " para ver o estado atual do processamento."
+        , storeOnlyLine1 =
+            "Seus arquivos foram enviados com sucesso e armazenados sem processamento. Verifique o "
+        , storeOnlyLine2 = " onde eles estão disponíveis."
+        , storeOnlyLine3 = ""
+        , resetLine1 = " Clique em "
+        , reset = "Redefinir"
+        , resetLine2 = " para enviar mais arquivos."
+        }
+    , selectedFiles = "Arquivos selecionados"
+    , languageLabel = Messages.Data.Language.pt
+    , flattenArchives = "Extrair o conteúdo do arquivo zip em itens separados, em vez de criar um único item com vários anexos."
+    , priority = "Prioridade"
+    , priorityInfo = "A prioridade utilizada pelo agendador ao processar arquivos enviados."
     }

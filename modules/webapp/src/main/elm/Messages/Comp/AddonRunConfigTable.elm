@@ -9,7 +9,9 @@ module Messages.Comp.AddonRunConfigTable exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -47,4 +49,20 @@ fr =
     { basics = Messages.Basics.fr
     , enabled = "Enabled"
     , trigger = "Triggered"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , enabled = "有効"
+    , trigger = "トリガー済み"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , enabled = "Ativado"
+    , trigger = "Acionado"
     }

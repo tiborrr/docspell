@@ -9,7 +9,9 @@ module Messages.Comp.ItemCard exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.Direction exposing (Direction)
@@ -76,4 +78,34 @@ fr tz =
     , formatDateShort = Messages.DateFormat.formatDateShort Messages.UiLanguage.French tz
     , directionLabel = Messages.Data.Direction.fr
     , showRelatedItems = "Afficher les documents liés"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , dueOn = "期限："
+    , new = "新規"
+    , openAttachmentFile = "添付ファイルを開く"
+    , gotoDetail = "詳細表示へ移動"
+    , cycleAttachments = "添付ファイルのサイクル"
+    , formatDateLong = Messages.DateFormat.formatDateLong Messages.UiLanguage.Japanese tz
+    , formatDateShort = Messages.DateFormat.formatDateShort Messages.UiLanguage.Japanese tz
+    , directionLabel = Messages.Data.Direction.ja
+    , showRelatedItems = "リンクされたアイテムを表示"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , dueOn = "Vence em"
+    , new = "Novo"
+    , openAttachmentFile = "Abrir arquivo anexo"
+    , gotoDetail = "Ir para a visualização de detalhes"
+    , cycleAttachments = "Alternar anexos"
+    , formatDateLong = Messages.DateFormat.formatDateLong Messages.UiLanguage.Portuguese tz
+    , formatDateShort = Messages.DateFormat.formatDateShort Messages.UiLanguage.Portuguese tz
+    , directionLabel = Messages.Data.Direction.pt
+    , showRelatedItems = "Exibir itens vinculados"
     }

@@ -9,7 +9,9 @@ module Messages.Page.NewInvite exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -102,4 +104,50 @@ la création d'une nouvelle clé.
 La création d'invitation requiert de fournir le mot 
 de passe configuré.
 """
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , createNewInvitations = "新しい招待を作成"
+    , invitationKey = "招待キー"
+    , password = "パスワード"
+    , reset = "リセット"
+    , newInvitationCreated = "新しい招待を作成しました。"
+    , inviteInfo =
+        """
+Docspell requires an invite when signing up. You can
+create these invites here and send them to friends so
+they can signup with docspell.
+
+Each invite can only be used once. You'll need to
+create one key for each person you want to invite.
+
+Creating an invite requires providing the password
+from the configuration.
+"""
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , createNewInvitations = "Criar novos convites"
+    , invitationKey = "Chave do convite"
+    , password = "Senha"
+    , reset = "Redefinir"
+    , newInvitationCreated = "Novo convite criado."
+    , inviteInfo =
+        """O Docspell exige um convite para o cadastro. Você pode
+criar esses convites aqui e enviá-los a amigos para que
+eles possam se cadastrar no Docspell.
+
+Cada convite só pode ser usado uma vez. Você precisará
+criar uma chave para cada pessoa que desejar convidar.
+
+A criação de um convite exige o fornecimento da senha
+da configuração."""
     }

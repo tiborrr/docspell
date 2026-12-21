@@ -5,7 +5,8 @@
 -}
 
 
-module Messages.Comp.DashboardManage exposing (Texts, de, fr, gb)
+module Messages.Comp.DashboardManage exposing (Texts, de, fr
+    , ja, gb, pt)
 
 import Http
 import Messages.Basics
@@ -61,4 +62,30 @@ fr =
     , nameExists = "Ce nom est déjà utilisé."
     , createDashboard = "Nouveau"
     , copyDashboard = "Copier"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , dashboardEdit = Messages.Comp.DashboardEdit.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , reallyDeleteDashboard = "このダッシュボードを本当に削除しますか？"
+    , nameEmpty = "名前を入力してください。"
+    , nameExists = "その名前は既に使用されています。"
+    , createDashboard = "新規作成"
+    , copyDashboard = "コピー"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , dashboardEdit = Messages.Comp.DashboardEdit.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , reallyDeleteDashboard = "Deseja realmente excluir este painel?"
+    , nameEmpty = "O nome não pode ficar em branco."
+    , nameExists = "O nome já está em uso."
+    , createDashboard = "Novo"
+    , copyDashboard = "Copiar"
     }

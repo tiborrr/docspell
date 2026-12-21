@@ -9,7 +9,9 @@ module Messages.Comp.ImapSettingsForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.SSLType exposing (SSLType)
@@ -93,4 +95,44 @@ fr =
     , ignoreCertCheck = "Ignorer la vérification des certificats"
     , enableOAuth2 = "Activer l'authentification OAuth2"
     , oauth2Info = "Ceci permet la connexion via XOAuth en utilisant le mot de passe comme token d'accès"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , sslTypeLabel = Messages.Data.SSLType.ja
+    , connectionNamePlaceholder = "接続名（例: 'gmail.com'）"
+    , connectionNameInfo = "接続名には空白や特殊文字を含めないでください。"
+    , imapHost = "IMAPホスト"
+    , imapHostPlaceholder = "IMAPホスト名（例: 'mail.gmail.com'）"
+    , imapPort = "IMAPポート"
+    , imapUser = "IMAPユーザー"
+    , imapUserPlaceholder = "IMAPユーザー名（例: 'your.name@gmail.com'）"
+    , imapPassword = "IMAPパスワード"
+    , imapPasswordPlaceholder = "パスワード"
+    , ssl = "SSL"
+    , ignoreCertCheck = "証明書チェックを無視する"
+    , enableOAuth2 = "OAuth2認証を有効にする"
+    , oauth2Info = "これを有効にすると、パスワードをアクセストークンとして使用してXOAuth経由で接続できるようになります。"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , sslTypeLabel = Messages.Data.SSLType.pt
+    , connectionNamePlaceholder = "Nome da conexão, ex.: 'gmail.com'"
+    , connectionNameInfo = "O nome da conexão não pode conter espaços em branco nem caracteres especiais."
+    , imapHost = "Host IMAP"
+    , imapHostPlaceholder = "Nome do host IMAP, ex.: 'mail.gmail.com'"
+    , imapPort = "Porta IMAP"
+    , imapUser = "Usuário IMAP"
+    , imapUserPlaceholder = "Nome de usuário IMAP, ex.: 'seu.nome@gmail.com'"
+    , imapPassword = "Senha IMAP"
+    , imapPasswordPlaceholder = "Senha"
+    , ssl = "SSL"
+    , ignoreCertCheck = "Ignorar verificação de certificado"
+    , enableOAuth2 = "Habilitar autenticação OAuth2"
+    , oauth2Info = "Ativar esta opção permite conectar via XOAuth usando a senha como token de acesso."
     }

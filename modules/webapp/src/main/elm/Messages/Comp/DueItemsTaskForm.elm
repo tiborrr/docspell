@@ -9,7 +9,9 @@ module Messages.Comp.DueItemsTaskForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -179,4 +181,86 @@ fr tz =
     , queryLabel = "Requête"
     , channelRequired = "Un canal valide doit être entré."
     , channelHeader = "Canaux"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , calEventInput = Messages.Comp.CalEventInput.ja tz
+    , httpError = Messages.Comp.HttpError.ja
+    , channelForm = Messages.Comp.ChannelForm.ja
+    , tagDropdown = Messages.Comp.TagDropdown.ja
+    , channelType = Messages.Data.ChannelType.ja
+    , channelRef = Messages.Comp.ChannelRefInput.ja
+    , reallyDeleteTask = "この通知タスクを本当に削除しますか？"
+    , startOnce = "一度だけ実行"
+    , startTaskNow = "このタスクを今すぐ開始"
+    , deleteThisTask = "このタスクを削除"
+    , enableDisable = "このタスクを有効または無効にします。"
+    , summary = "概要"
+    , summaryInfo = "表示用の人間が読める名前"
+    , tagsInclude = "含めるタグ (AND)"
+    , tagsIncludeInfo = "アイテムにはここに指定されたすべてのタグが含まれている必要があります。"
+    , tagsExclude = "除外するタグ (OR)"
+    , tagsExcludeInfo = "アイテムにはここに指定されたタグが含まれていてはいけません。"
+    , remindDaysLabel = "リマインド日数"
+    , remindDaysInfo = "`today+remindDays` より*前の*期限のアイテムを選択"
+    , capOverdue = "期限切れのアイテムをキャプチャ"
+    , capOverdueInfo = "チェックを入れると、期限が `今日 - remindDays` より*大きい*アイテムのみが対象となります。"
+    , schedule = "スケジュール"
+    , scheduleClickForHelp = "ヘルプはこちらをクリック"
+    , scheduleInfo =
+        "このタスクを実行する頻度と時間を指定します。 "
+            ++ "英語の3文字の曜日を使用します。単一の値、または "
+            ++ "リスト（例：1,2,3）、範囲（例：1..3）、または「*」（すべてを意味する） "
+            ++ "各パートに対して許可されます。"
+    , connectionMissing = "E-Mail接続が設定されていません。E-Mail設定から追加してください。"
+    , invalidCalEvent = "カレンダーイベントが無効です。"
+    , remindDaysRequired = "Remind-Daysは必須項目です。"
+    , recipientsRequired = "少なくとも1人の受信者が必要です。"
+    , queryLabel = "クエリ"
+    , channelRequired = "有効なチャンネルを指定してください。"
+    , channelHeader = "チャンネル"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , calEventInput = Messages.Comp.CalEventInput.pt tz
+    , httpError = Messages.Comp.HttpError.pt
+    , channelForm = Messages.Comp.ChannelForm.pt
+    , tagDropdown = Messages.Comp.TagDropdown.pt
+    , channelType = Messages.Data.ChannelType.pt
+    , channelRef = Messages.Comp.ChannelRefInput.pt
+    , reallyDeleteTask = "Deseja realmente excluir esta tarefa de notificação?"
+    , startOnce = "Executar uma vez"
+    , startTaskNow = "Iniciar esta tarefa agora"
+    , deleteThisTask = "Excluir esta tarefa"
+    , enableDisable = "Ativar ou desativar esta tarefa."
+    , summary = "Resumo"
+    , summaryInfo = "Um nome legível para identificação, apenas para exibição"
+    , tagsInclude = "Incluir etiquetas (e)"
+    , tagsIncludeInfo = "Os itens devem ter todas as etiquetas especificadas aqui."
+    , tagsExclude = "Excluir etiquetas (ou)"
+    , tagsExcludeInfo = "Os itens não devem ter nenhuma etiqueta especificada aqui."
+    , remindDaysLabel = "Dias do lembrete"
+    , remindDaysInfo = "Selecionar itens com uma data de vencimento *menor que* `today+remindDays`"
+    , capOverdue = "Limitar itens em atraso"
+    , capOverdueInfo = "Se marcado, apenas itens com uma data de vencimento *maior que* `today - remindDays` são considerados."
+    , schedule = "Agendamento"
+    , scheduleClickForHelp = "Clique aqui para obter ajuda"
+    , scheduleInfo =
+        "Especifique a frequência e quando esta tarefa deve ser executada. "
+            ++ "Use English 3-letter weekdays. Either a single value, "
+            ++ "a list (ex. 1,2,3), a range (ex. 1..3) or a '*' (meaning all) "
+            ++ "is allowed for each part."
+    , connectionMissing = "Nenhuma conexão de e-mail configurada. Vá para as Configurações de e-mail para adicionar uma."
+    , invalidCalEvent = "O evento do calendário não é válido."
+    , remindDaysRequired = "Dias para lembrete é obrigatório."
+    , recipientsRequired = "Pelo menos um destinatário é obrigatório."
+    , queryLabel = "Consulta"
+    , channelRequired = "Um canal válido deve ser informado."
+    , channelHeader = "Canais"
     }

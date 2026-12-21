@@ -5,7 +5,8 @@
 -}
 
 
-module Messages.Comp.DownloadAll exposing (Texts, de, fr, gb)
+module Messages.Comp.DownloadAll exposing (Texts, de, fr
+    , ja, gb, pt)
 
 import Messages.Data.DownloadFileType
 import Util.Size
@@ -110,4 +111,58 @@ fr =
     , downloadCreateText = "Vous pouvez créer le téléchargement sur le serveur. Une fois qu'il est prêt, le bouton téléchargera le fichier zip."
     , downloadCreate = "Créer Télécharger"
     , downloadNow = "Télécharger l'archive!"
+    }
+
+
+ja : Texts
+ja =
+    { downloadFileType = Messages.Data.DownloadFileType.ja
+    , downloadFileTypeLabel = "ファイル形式"
+    , noResults = "ダウンロード可能な結果はありません。"
+    , summary = \files -> \size -> "Download consists of " ++ String.fromInt files ++ " files (" ++ size ++ ")."
+    , close = "閉じる"
+    , downloadPreparing = "ダウンロードの準備中です…"
+    , downloadTooLarge = "ファイルサイズが大きすぎます。"
+    , downloadConfigText =
+        \maxNum ->
+            \maxSize ->
+                \curSize ->
+                    "The maximum number of files allowed is "
+                        ++ String.fromInt maxNum
+                        ++ " and maximum size is "
+                        ++ byteStr maxSize
+                        ++ " (current size would be "
+                        ++ byteStr curSize
+                        ++ "). "
+    , downloadReady = "ダウンロードの準備が完了しました！"
+    , downloadCreateText = "サーバー上でダウンロードファイルを生成します。準備ができると、ボタンからzipファイルをダウンロードできます。"
+    , downloadCreate = "ダウンロードを作成"
+    , downloadNow = "今すぐダウンロード"
+    }
+
+
+pt : Texts
+pt =
+    { downloadFileType = Messages.Data.DownloadFileType.pt
+    , downloadFileTypeLabel = "Quais arquivos"
+    , noResults = "Nenhum resultado para baixar."
+    , summary = \files -> \size -> "O download consiste em " ++ String.fromInt files ++ " arquivos (" ++ size ++ ")."
+    , close = "Fechar"
+    , downloadPreparing = "O download está sendo preparado…"
+    , downloadTooLarge = "O download é grande demais."
+    , downloadConfigText =
+        \maxNum ->
+            \maxSize ->
+                \curSize ->
+                    "O número máximo de arquivos permitido é "
+                        ++ String.fromInt maxNum
+                        ++ " e o tamanho máximo é "
+                        ++ byteStr maxSize
+                        ++ " (o tamanho atual seria "
+                        ++ byteStr curSize
+                        ++ "). "
+    , downloadReady = "O donwload está pronto!"
+    , downloadCreateText = "Você pode criar o download no servidor. Assim que estiver pronto, o botão baixará o arquivo zip."
+    , downloadCreate = "Criar download"
+    , downloadNow = "Baixar agora!"
     }

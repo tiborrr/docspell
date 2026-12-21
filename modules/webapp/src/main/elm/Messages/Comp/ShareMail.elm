@@ -9,7 +9,9 @@ module Messages.Comp.ShareMail exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -79,4 +81,40 @@ Ci-joints les documents:
 Cordialement
 """
     , mailSent = "Mail envoyé."
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , itemMail = Messages.Comp.ItemMail.ja
+    , subjectTemplate = \mt -> "Shared Documents" ++ (Maybe.map (\n -> ": " ++ n) mt |> Maybe.withDefault "")
+    , bodyTemplate = \url -> """Hi,
+
+you can find the documents here:
+
+    """ ++ url ++ """
+
+Kind regards
+"""
+    , mailSent = "メールを送信しました。"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , itemMail = Messages.Comp.ItemMail.pt
+    , subjectTemplate = \mt -> "Documentos compartilhados:" ++ (Maybe.map (\n -> ": " ++ n) mt |> Maybe.withDefault "")
+    , bodyTemplate = \url -> """Olá,
+
+ você pode encontrar os documentos aqui:
+
+    """ ++ url ++ """
+
+ Atenciosamente,
+"""
+    , mailSent = "E-mail enviado."
     }

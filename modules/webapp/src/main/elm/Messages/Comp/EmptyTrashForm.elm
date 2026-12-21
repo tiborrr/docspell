@@ -9,7 +9,9 @@ module Messages.Comp.EmptyTrashForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -53,4 +55,24 @@ fr tz =
     , schedule = "Programmation"
     , minAge = "Durée minimum (jours)"
     , minAgeInfo = "Durée minimum en jours avant qu'un document soit supprimé. L'heure de la dernière mise à jour est utilisée."
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , calEventInput = Messages.Comp.CalEventInput.ja tz
+    , schedule = "スケジュール"
+    , minAge = "最小期間（日）"
+    , minAgeInfo = "削除対象となるアイテムの最小経過日数（日）。最終更新日時が使用されます。"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , calEventInput = Messages.Comp.CalEventInput.pt tz
+    , schedule = "Agendamento"
+    , minAge = "Idade Mínima (Dias)"
+    , minAgeInfo = "A idade mínima em dias de um item a ser removido. A data da última atualização é utilizada."
     }

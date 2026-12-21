@@ -75,3 +75,33 @@ fr tz =
     , noName = "Aucun nom"
     , unconfirmed = "Non validé"
     }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { passwordForm = Messages.Comp.SharePasswordForm.ja
+    , basics = Messages.Basics.ja
+    , field = Messages.Data.Fields.ja
+    , formatDateLong = Messages.DateFormat.formatDateLong Japanese tz
+    , formatDateShort = Messages.DateFormat.formatDateShort Japanese tz
+    , authFailed = "この共有リンクは存在しません。"
+    , httpError = Messages.Comp.HttpError.ja
+    , tagsAndFields = "タグとフィールド"
+    , noName = "名前なし"
+    , unconfirmed = "未確認"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { passwordForm = Messages.Comp.SharePasswordForm.pt
+    , basics = Messages.Basics.pt
+    , field = Messages.Data.Fields.pt
+    , formatDateLong = Messages.DateFormat.formatDateLong Portuguese tz
+    , formatDateShort = Messages.DateFormat.formatDateShort Portuguese tz
+    , authFailed = "Este compartilhamento não existe."
+    , httpError = Messages.Comp.HttpError.pt
+    , tagsAndFields = "Etiquetas e Campos"
+    , noName = "Sem nome"
+    , unconfirmed = "Não confirmado"
+    }

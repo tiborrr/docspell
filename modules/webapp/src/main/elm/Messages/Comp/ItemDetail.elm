@@ -9,7 +9,9 @@ module Messages.Comp.ItemDetail exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -202,3 +204,89 @@ fr tz =
 
 
 -- TODO translate-fr
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { addFilesForm = Messages.Comp.ItemDetail.AddFilesForm.ja
+    , itemInfoHeader = Messages.Comp.ItemDetail.ItemInfoHeader.ja tz
+    , singleAttachment = Messages.Comp.ItemDetail.SingleAttachment.ja tz
+    , sentMails = Messages.Comp.SentMails.ja tz
+    , notes = Messages.Comp.ItemDetail.Notes.ja
+    , itemMail = Messages.Comp.ItemMail.ja
+    , detailEdit = Messages.Comp.DetailEdit.ja
+    , confirmModal = Messages.Comp.ItemDetail.ConfirmModal.ja
+    , itemLinkForm = Messages.Comp.ItemLinkForm.ja tz
+    , runAddonForm = Messages.Comp.ItemDetail.RunAddonForm.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , key = "キー"
+    , backToSearchResults = "検索結果に戻る"
+    , previousItem = "前のアイテム"
+    , nextItem = "次のアイテム"
+    , sendMail = "メールを送信"
+    , addMoreFiles = "このアイテムにさらにファイルを追加"
+    , confirmItemMetadata = "メタデータの確認"
+    , confirm = "確認"
+    , unconfirmItemMetadata = "アイテムのメタデータを未確認にする"
+    , reprocessItem = "このアイテムを再処理する"
+    , deleteThisItem = "このアイテムを削除"
+    , undeleteThisItem = "このアイテムを復元する"
+    , sentEmails = "送信済みE-Mail"
+    , sendThisItemViaEmail = "この項目をE-Mailで送信"
+    , itemId = "アイテムID"
+    , createdOn = "作成日"
+    , lastUpdateOn = "最終更新日:"
+    , sendingMailNow = "E-Mailを送信中…"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Japanese tz
+    , mailSendSuccessful = "メールを送信しました。"
+    , showQrCode = "URLをQRコードで表示"
+    , close = "閉じる"
+    , selectItem = "この項目を選択"
+    , deselectItem = "このアイテムの選択を解除"
+    , relatedItems = "リンク済みアイテム"
+    , runAddonLabel = "アドオンを実行"
+    , runAddonTitle = "このアイテムにアドオンを実行"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { addFilesForm = Messages.Comp.ItemDetail.AddFilesForm.pt
+    , itemInfoHeader = Messages.Comp.ItemDetail.ItemInfoHeader.pt tz
+    , singleAttachment = Messages.Comp.ItemDetail.SingleAttachment.pt tz
+    , sentMails = Messages.Comp.SentMails.pt tz
+    , notes = Messages.Comp.ItemDetail.Notes.pt
+    , itemMail = Messages.Comp.ItemMail.pt
+    , detailEdit = Messages.Comp.DetailEdit.pt
+    , confirmModal = Messages.Comp.ItemDetail.ConfirmModal.pt
+    , itemLinkForm = Messages.Comp.ItemLinkForm.pt tz
+    , runAddonForm = Messages.Comp.ItemDetail.RunAddonForm.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , key = "Chave"
+    , backToSearchResults = "Voltar aos resultados da busca"
+    , previousItem = "Item anterior"
+    , nextItem = "Próximo item"
+    , sendMail = "Enviar e-mail"
+    , addMoreFiles = "Adicionar mais arquivos a este item"
+    , confirmItemMetadata = "Confirmar metadados"
+    , confirm = "Confirmar"
+    , unconfirmItemMetadata = "Desfazer confirmação dos metadados do item"
+    , reprocessItem = "Reprocessar este item"
+    , deleteThisItem = "Excluir este item"
+    , undeleteThisItem = "Restaurar este item"
+    , sentEmails = "E-mails enviados"
+    , sendThisItemViaEmail = "Enviar este item por e-mail"
+    , itemId = "ID do item"
+    , createdOn = "Criado em"
+    , lastUpdateOn = "Última atualização em"
+    , sendingMailNow = "Enviando e-mail…"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Portuguese tz
+    , mailSendSuccessful = "E-mail enviado."
+    , showQrCode = "Exibir URL como código QR"
+    , close = "Fechar"
+    , selectItem = "Selecionar este item"
+    , deselectItem = "Desmarcar este item"
+    , relatedItems = "Itens vinculados"
+    , runAddonLabel = "Executar complemento"
+    , runAddonTitle = "Executar um complemento neste item"
+    }

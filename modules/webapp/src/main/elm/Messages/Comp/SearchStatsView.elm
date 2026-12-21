@@ -9,7 +9,9 @@ module Messages.Comp.SearchStatsView exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 
@@ -53,4 +55,26 @@ fr =
     , avg = "Moyenne"
     , min = "Min"
     , max = "Max"
+    }
+
+
+ja : Texts
+ja =
+    { items = "アイテム"
+    , count = "件数"
+    , sum = "合計"
+    , avg = "平均"
+    , min = "最小"
+    , max = "最大"
+    }
+
+
+pt : Texts
+pt =
+    { items = "Itens"
+    , count = "Contagem"
+    , sum = "Soma"
+    , avg = "Média"
+    , min = "Mín"
+    , max = "Máx"
     }

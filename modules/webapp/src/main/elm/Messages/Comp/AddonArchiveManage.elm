@@ -9,7 +9,9 @@ module Messages.Comp.AddonArchiveManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -83,4 +85,38 @@ fr =
     , installNow = "Installation de l'addon"
     , updateNow = "Actualiser l'addon"
     , description = "Description"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , addonArchiveTable = Messages.Comp.AddonArchiveTable.ja
+    , addonArchiveForm = Messages.Comp.AddonArchiveForm.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , newAddonArchive = "新しいアドオン"
+    , reallyDeleteAddonArchive = "このアドオンを本当に削除しますか？"
+    , createNewAddonArchive = "新しいアドオンをインストール"
+    , deleteThisAddonArchive = "このアドオンを削除"
+    , correctFormErrors = "フォーム内のエラーを修正してください。"
+    , installNow = "アドオンをインストール"
+    , updateNow = "アドオンを更新"
+    , description = "説明"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , addonArchiveTable = Messages.Comp.AddonArchiveTable.pt
+    , addonArchiveForm = Messages.Comp.AddonArchiveForm.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , newAddonArchive = "Novo addon"
+    , reallyDeleteAddonArchive = "Deseja realmente excluir este addon?"
+    , createNewAddonArchive = "Instalar novo addon"
+    , deleteThisAddonArchive = "Excluir este addon"
+    , correctFormErrors = "Por favor, corrija os erros no formulário."
+    , installNow = "Instalar addon"
+    , updateNow = "Atualizar addon"
+    , description = "Descrição"
     }

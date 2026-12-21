@@ -9,7 +9,9 @@ module Messages.Basics exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 
@@ -188,5 +190,97 @@ afin de rendre ce document visible. Ce message sera ainsi masqué.
     , shares = "Partages"
     , sources = "Sources"
     , periodicQueries = "Requêtes Périodiques"
+    , notificationHooks = "Webhooks"
+    }
+
+
+ja : Texts
+ja =
+    { incoming = "受信"
+    , outgoing = "送信"
+    , deleted = "削除済み"
+    , tags = "タグ"
+    , items = "アイテム"
+    , submit = "送信"
+    , submitThisForm = "このフォームを送信する"
+    , cancel = "キャンセル"
+    , delete = "削除"
+    , created = "作成日"
+    , edit = "編集"
+    , back = "戻る"
+    , backToList = "リストに戻る"
+    , searchPlaceholder = "検索…"
+    , selectPlaceholder = "選択…"
+    , id = "ID"
+    , ok = "OK"
+    , yes = "はい"
+    , no = "いいえ"
+    , chooseTag = "タグを選択…"
+    , loading = "読み込み中…"
+    , name = "名称"
+    , organization = "組織"
+    , person = "人物"
+    , equipment = "機器"
+    , folder = "フォルダ"
+    , date = "日付"
+    , correspondent = "対応者"
+    , concerning = "件名"
+    , customFields = "カスタムフィールド"
+    , direction = "方向"
+    , folderNotOwnerWarning =
+        """
+You are **not a member** of this folder. This item will be **hidden**
+from any search now. Use a folder where you are a member of to make this
+item visible. This message will disappear then.
+                      """
+    , shares = "共有"
+    , sources = "ソース"
+    , periodicQueries = "定期クエリ"
+    , notificationHooks = "Webhook"
+    }
+
+
+pt : Texts
+pt =
+    { incoming = "Entrada"
+    , outgoing = "Saída"
+    , deleted = "Excluídos"
+    , tags = "Etiquetas"
+    , items = "Itens"
+    , submit = "Enviar"
+    , submitThisForm = "Enviar este formulário"
+    , cancel = "Cancelar"
+    , delete = "Excluir"
+    , created = "Criado"
+    , edit = "Editar"
+    , back = "Voltar"
+    , backToList = "Voltar para a lista"
+    , searchPlaceholder = "Buscar…"
+    , selectPlaceholder = "Selecionar…"
+    , id = "ID"
+    , ok = "Ok"
+    , yes = "Sim"
+    , no = "Não"
+    , chooseTag = "Escolha uma etiqueta…"
+    , loading = "Carregando…"
+    , name = "Nome"
+    , organization = "Organização"
+    , person = "Pessoa"
+    , equipment = "Equipamento"
+    , folder = "Pasta"
+    , date = "Data"
+    , correspondent = "Correspondente"
+    , concerning = "Assunto"
+    , customFields = "Campos personalizados"
+    , direction = "Direção"
+    , folderNotOwnerWarning =
+        """
+Você **não é membro** desta pasta. Este item ficará **oculto**
+de qualquer busca agora. Use uma pasta da qual você seja membro para tornar este
+item visível. Esta mensagem desaparecerá depois.
+                      """
+    , shares = "Compartilhamentos"
+    , sources = "Fontes"
+    , periodicQueries = "Consultas periódicas"
     , notificationHooks = "Webhooks"
     }

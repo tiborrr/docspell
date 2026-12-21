@@ -9,7 +9,9 @@ module Messages.Comp.PersonTable exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.PersonUse exposing (PersonUse)
@@ -53,4 +55,24 @@ fr =
     , contact = "Contact"
     , use = "Utiliser"
     , personUseLabel = Messages.Data.PersonUse.fr
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , address = "住所"
+    , contact = "連絡先"
+    , use = "使用方法"
+    , personUseLabel = Messages.Data.PersonUse.ja
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , address = "Endereço"
+    , contact = "Contato"
+    , use = "Uso"
+    , personUseLabel = Messages.Data.PersonUse.pt
     }

@@ -5,7 +5,8 @@
 -}
 
 
-module Messages.Page.DefaultDashboard exposing (Texts, de, fr, gb)
+module Messages.Page.DefaultDashboard exposing (Texts, de, fr
+    , ja, gb, pt)
 
 import Messages.Basics
 
@@ -58,4 +59,30 @@ fr =
     , summaryName = "Résumé"
     , dueInDays = \n -> "Échéance dans " ++ String.fromInt n ++ " jours"
     , newDocsName = "Nouveaux documents"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , default = "デフォルト"
+    , welcomeName = "ウェルカムメッセージ"
+    , welcomeTitle = "# Docspellへようこそ"
+    , welcomeBody = "Docspellはドキュメントを整理します。"
+    , summaryName = "概要"
+    , dueInDays = \n -> "Due in " ++ String.fromInt n ++ " days"
+    , newDocsName = "新しいドキュメント"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , default = "Padrão"
+    , welcomeName = "Mensagem de boas-vindas"
+    , welcomeTitle = "# Bem-vindo ao Docspell"
+    , welcomeBody = "O Docspell mantém seus documentos organizados."
+    , summaryName = "Resumo"
+    , dueInDays = \n -> "Vence em " ++ String.fromInt n ++ " dias"
+    , newDocsName = "Novos documentos"
     }

@@ -9,7 +9,9 @@ module Messages.Comp.ExpandCollapse exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 
@@ -37,4 +39,18 @@ fr : Texts
 fr =
     { showMoreLabel = "Voir plus..."
     , showLessLabel = "Voir moins..."
+    }
+
+
+ja : Texts
+ja =
+    { showMoreLabel = "もっと見る …"
+    , showLessLabel = "閉じる …"
+    }
+
+
+pt : Texts
+pt =
+    { showMoreLabel = "Mostrar mais …"
+    , showLessLabel = "Mostrar menos …"
     }

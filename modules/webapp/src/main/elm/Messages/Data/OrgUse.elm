@@ -8,7 +8,9 @@
 module Messages.Data.OrgUse exposing
     ( de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.OrgUse exposing (OrgUse(..))
@@ -42,3 +44,23 @@ fr pu =
 
         Disabled ->
             "inactif"
+
+
+ja : OrgUse -> String
+ja pu =
+    case pu of
+        Correspondent ->
+            "対応者"
+
+        Disabled ->
+            "無効"
+
+
+pt : OrgUse -> String
+pt pu =
+    case pu of
+        Correspondent ->
+            "Correspondente"
+
+        Disabled ->
+            "Desativada"

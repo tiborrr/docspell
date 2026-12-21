@@ -9,7 +9,9 @@ module Messages.Comp.ScanMailboxForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -334,4 +336,178 @@ fr tz =
     , save = "Enregistrer"
     , saveNewTitle = "Enregistrer une nouvelle tâche"
     , updateTitle = "Mettre à jour la tâche"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , calEventInput = Messages.Comp.CalEventInput.ja tz
+    , httpError = Messages.Comp.HttpError.ja
+    , tagDropdown = Messages.Comp.TagDropdown.ja
+    , reallyDeleteTask = "このスキャンメールボックスタスクを本当に削除しますか？"
+    , startOnce = "一度だけ実行"
+    , startNow = "このタスクを今すぐ開始"
+    , deleteThisTask = "このタスクを削除"
+    , generalTab = "全般"
+    , processingTab = "処理中"
+    , additionalFilterTab = "追加フィルタ"
+    , postProcessingTab = "後処理"
+    , metadataTab = "メタデータ"
+    , scheduleTab = "スケジュール"
+    , processingTabInfo = "これらの設定は、メールサーバーからどのメールを取得するかを定義します。"
+    , additionalFilterTabInfo = "これらのフィルターは、インポートするメールを選択するために、メールボックスから取得されたメールに適用されます。"
+    , postProcessingTabInfo = "これはダウンロードされたメールの処理内容を定義します。"
+    , metadataTabInfo = "このタスクで作成されるすべてのアイテムに付与するメタデータを定義します。"
+    , scheduleTabInfo = "メールのインポート時間を定義します。"
+    , selectConnection = "接続を選択..."
+    , enableDisable = "このタスクを有効または無効にします。"
+    , mailbox = "メールボックス"
+    , summary = "概要"
+    , summaryInfo = "表示用の人間が読める名前"
+    , connectionInfo = "メール取得に使用するIMAP接続です。"
+    , folders = "フォルダ"
+    , foldersInfo = "メールを検索するフォルダ。"
+    , receivedHoursInfo = "`now - receivedHours` より新しいメールを選択"
+    , receivedHoursLabel = "受信からの時間"
+    , fileFilter = "ファイルフィルター"
+    , fileFilterInfo =
+        "添付ファイルをフィルタリングするためのファイルグロブを指定してください。例：pdfファイルのみを抽出する場合： "
+            ++ "`*.pdf`。メール本文を含める場合は、htmlファイルまたは "
+            ++ "`mail.html`です。ワイルドカードは次のようにORで結合できます： "
+            ++ "`*.pdf|mail.html`を許可します。ファイルフィルタを指定しない場合のデフォルトは "
+            ++ "すべてを含む `*` "
+    , subjectFilter = "件名フィルタ"
+    , subjectFilterInfo =
+        "件名でメールをフィルタリングするためのファイルグロブを指定します。例: "
+            ++ "`*Scanned Document*`です。ファイルフィルタを指定しない場合のデフォルトはすべてを含む `*` です。"
+    , postProcessingLabel = "取得したすべてのメールに後処理を適用します。"
+    , postProcessingInfo =
+        "メールは取得されたが「追加フィルター」によりインポートされなかった場合、このフラグを "
+            ++ "これらをターゲットフォルダに移動するか削除するか（ここで定義された内容を） "
+            ++ "制御します。チェックを外している場合、インポートされたメールのみ "
+            ++ "が後処理され、それ以外は元の場所に残ります。"
+    , targetFolder = "対象フォルダ"
+    , targetFolderInfo = "メールをこのフォルダに移動します。"
+    , deleteMailLabel = "インポートしたメールを削除"
+    , deleteMailInfo =
+        "Docspellによって取得されたすべてのメールを削除するかどうか。これは…にのみ適用されます。 "
+            ++ "*対象フォルダ*が設定されていません。"
+    , itemDirection = "アイテム方向"
+    , automatic = "自動"
+    , itemDirectionInfo =
+        "項目の方向を設定します。すべてのメールが受信のみ、または "
+            ++ "送信時については、ここで設定できます。それ以外の場合は、内容から推測されます。 "
+            ++ "送信者と受信者の両方で。"
+    , itemFolder = "アイテムフォルダ"
+    , itemFolderInfo = "このメールボックスのすべてのアイテムを選択したフォルダに移動"
+    , tagsInfo = "アイテムに適用するタグを選択してください。"
+    , documentLanguage = "言語"
+    , documentLanguageInfo =
+        "テキスト抽出およびテキスト分析に使用されます。この "
+            ++ "ここで指定されない場合は、組織のデフォルト言語が使用されます。"
+    , scanRecursivelyInfo = "指定されたフォルダのサブフォルダ内もスキャンします。"
+    , scanRecursivelyLabel = "フォルダを再帰的にスキャン"
+    , schedule = "スケジュール"
+    , scheduleClickForHelp = "ヘルプはこちらをクリック"
+    , scheduleInfo =
+        "このタスクを実行する頻度と時間を指定します。 "
+            ++ "英語の3文字の曜日を使用します。単一の値、または "
+            ++ "リスト（例：1,2,3）、範囲（例：1..3）、または「*」（すべてを意味する） "
+            ++ "各パートに対して許可されます。"
+    , connectionMissing = "E-Mail接続が設定されていません。E-Mail設定から追加してください。"
+    , noProcessingFolders = "処理対象のフォルダが指定されていません。"
+    , invalidCalEvent = "カレンダーイベントが無効です。"
+    , attachmentsOnlyLabel = "メールの添付ファイルのみをインポート"
+    , attachmentsOnlyInfo = "メール本文を破棄し、添付ファイルのみをインポートします。"
+    , save = "保存"
+    , saveNewTitle = "新しいタスクを保存"
+    , updateTitle = "タスクを更新する"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , calEventInput = Messages.Comp.CalEventInput.pt tz
+    , httpError = Messages.Comp.HttpError.pt
+    , tagDropdown = Messages.Comp.TagDropdown.pt
+    , reallyDeleteTask = "Deseja realmente excluir esta tarefa de varredura da caixa de e-mail?"
+    , startOnce = "Iniciar uma vez"
+    , startNow = "Iniciar esta tarefa agora"
+    , deleteThisTask = "Excluir esta tarefa"
+    , generalTab = "Geral"
+    , processingTab = "Processamento"
+    , additionalFilterTab = "Filtro adicional"
+    , postProcessingTab = "Pós-processamento"
+    , metadataTab = "Metadados"
+    , scheduleTab = "Agendamento"
+    , processingTabInfo = "Estas configurações definem quais e-mails são buscados do servidor de e-mail."
+    , additionalFilterTabInfo = "Estes filtros são aplicados aos e-mails buscados da caixa de correio para selecionar os que devem ser importados."
+    , postProcessingTabInfo = "Isto define o que acontece com os e-mails que foram baixados."
+    , metadataTabInfo = "Defina os metadados que devem ser vinculados a todos os itens criados por esta tarefa."
+    , scheduleTabInfo = "Defina quando os e-mails devem ser importados."
+    , selectConnection = "Selecionar conexão..."
+    , enableDisable = "Ativar ou desativar esta tarefa."
+    , mailbox = "Caixa de correio"
+    , summary = "Resumo"
+    , summaryInfo = "Um nome legível, apenas para exibição"
+    , connectionInfo = "A conexão IMAP a ser usada para buscar e-mails."
+    , folders = "Pastas"
+    , foldersInfo = "As pastas onde procurar e-mails."
+    , receivedHoursInfo = "Selecionar e-mails mais recentes que `now - receivedHours`"
+    , receivedHoursLabel = "Recebidos nas últimas horas"
+    , fileFilter = "Filtro de arquivo"
+    , fileFilterInfo =
+        "Especifique um padrão glob de arquivo para filtrar anexos. Por exemplo, para extrair apenas arquivos pdf: "
+            ++ "`*.pdf`. Se desejar incluir o corpo do e-mail, permita arquivos html ou "
+            ++ "`mail.html`. Padrões glob podem ser combinados com OR, assim: "
+            ++ "`*.pdf|mail.html`. Sem filtro de arquivo, o padrão é "
+            ++ "`*`, que inclui tudo."
+    , subjectFilter = "Filtro de assunto"
+    , subjectFilterInfo =
+        "Especifique um padrão glob para filtrar e-mails por assunto. Por exemplo: "
+            ++ "`*Scanned Document*`. Sem filtro definido, o padrão é `*`, que inclui tudo."
+    , postProcessingLabel = "Aplicar pós-processamento a todos os e-mails obtidos."
+    , postProcessingInfo =
+        "Quando e-mails são obtidos mas não importados devido aos 'Filtros adicionais', esta opção pode "
+            ++ "controlar se, ainda assim, eles devem ser movidos para uma pasta de destino ou excluídos "
+            ++ "(o que estiver definido aqui). Se desmarcado, apenas os e-mails importados "
+            ++ "são pós-processados; os demais permanecem onde estão."
+    , targetFolder = "Pasta de destino"
+    , targetFolderInfo = "Mover e-mails para esta pasta."
+    , deleteMailLabel = "Excluir e-mails importados"
+    , deleteMailInfo =
+        "Se todos os e-mails obtidos pelo docspell devem ser excluídos. Isso se aplica apenas se "
+            ++ "a *pasta de destino* não estiver definida."
+    , itemDirection = "Direção do item"
+    , automatic = "Automático"
+    , itemDirectionInfo =
+        "Define a direção para um item. Se você sabe que todos os e-mails são de entrada ou "
+            ++ "de saída, você pode definir isso aqui. Caso contrário, a direção será deduzida "
+            ++ "observando o remetente e o destinatário."
+    , itemFolder = "Pasta do item"
+    , itemFolderInfo = "Colocar todos os itens desta caixa postal na pasta selecionada"
+    , tagsInfo = "Escolha as etiquetas que devem ser aplicadas aos itens."
+    , documentLanguage = "Idioma"
+    , documentLanguageInfo =
+        "Usado para extração e análise de texto. O "
+            ++ "idioma padrão do coletivo será usado se não for especificado aqui."
+    , scanRecursivelyInfo = "Escanear também as subpastas das pastas informadas em busca de e-mails."
+    , scanRecursivelyLabel = "Varrer pastas recursivamente"
+    , schedule = "Agendamento"
+    , scheduleClickForHelp = "Clique aqui para obter ajuda"
+    , scheduleInfo =
+        "Especifique com que frequência e quando esta tarefa deve ser executada. "
+            ++ "Use as 3 letras iniciais dos dias da semana em inglês. É permitido usar um único valor, "
+            ++ "uma lista (ex: 1,2,3), um intervalo (ex: 1..3) ou um '*' (significando todos) "
+            ++ "para cada parte."
+    , connectionMissing = "Nenhuma conexão de e-mail configurada. Vá para Configurações de e-mail para adicionar uma."
+    , noProcessingFolders = "Nenhuma pasta de processamento informada."
+    , invalidCalEvent = "O evento de calendário não é válido."
+    , attachmentsOnlyLabel = "Importar apenas anexos de e-mail"
+    , attachmentsOnlyInfo = "Descarta o corpo do e-mail e importa apenas os anexos."
+    , save = "Salvar"
+    , saveNewTitle = "Salvar nova tarefa"
+    , updateTitle = "Atualizar tarefa"
     }

@@ -9,7 +9,9 @@ module Messages.Page.UserSettings exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -247,4 +249,122 @@ moins un canal de communication.
     , periodicQueryInfoText = "Des requêtes périodiques peuvent être définies."
     , channels = "Canaux de notification"
     , channelInfoText = "Les canaux sont utilisés pour envoyer des messages de notification."
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , changePasswordForm = Messages.Comp.ChangePasswordForm.ja
+    , uiSettingsManage = Messages.Comp.UiSettingsManage.ja
+    , emailSettingsManage = Messages.Comp.EmailSettingsManage.ja
+    , imapSettingsManage = Messages.Comp.ImapSettingsManage.ja
+    , notificationManage = Messages.Comp.DueItemsTaskManage.ja tz
+    , scanMailboxManage = Messages.Comp.ScanMailboxManage.ja tz
+    , notificationHookManage = Messages.Comp.NotificationHookManage.ja
+    , periodicQueryTask = Messages.Comp.PeriodicQueryTaskManage.ja tz
+    , channelManage = Messages.Comp.NotificationChannelManage.ja
+    , otpSetup = Messages.Comp.OtpSetup.ja tz
+    , userSettings = "ユーザー設定"
+    , uiSettings = "UI設定"
+    , notifications = "通知"
+    , scanMailbox = "メールボックスをスキャン"
+    , emailSettingSmtp = "E-Mail設定 (SMTP)"
+    , emailSettingImap = "E-Mail設定 (IMAP)"
+    , changePassword = "パスワードの変更"
+    , channelSettings = "通知チャンネル"
+    , uiSettingsInfo =
+        "これらの設定はWeb UIのみに影響します。設定はコレクティブまたは個人のユーザーに保存できます。両方の値が存在する場合、個人の設定が優先されます。"
+    , scanMailboxInfo1 =
+        "Docspellはメールボックスのフォルダをスキャンして、メールをインポートできます。 "
+            ++ "接続情報を入力してください： "
+            ++ "お使いのe-mail（IMAP）設定"
+    , scanMailboxInfo2 =
+        """\n            Docspellは、設定されたすべてのフォルダをスキャンし、検索条件に\n            一致するメールをインポートします。以前の実行ですでにインポートされ、\n            対応するアイテムがまだ存在する場合、そのメールはスキップされます。\n            Docspellへのメール送信後、別のフォルダへの移動、削除、またはそのまま\n            にするかを選択できます。後者の場合、同じメールを再度読み込まないよう\n            スケジュールを調整する必要があります。"""
+    , otpMenu = "2要素認証"
+    , dueItems = "期限切れアイテムの照会"
+    , notificationInfoText = """
+
+Docspell can send notification messages on various events. You can
+choose from these channels to send messages:
+[Matrix](https://matrix.org), [Gotify](https://gotify.net) or E-Mail.
+At last you can send a plain http request with the event details in
+its payload.
+
+Additionally, you can setup queries that are executed periodically.
+The results are send as a notification message.
+
+A notification setting needs at least one communication channel, which
+must be created before.
+
+"""
+    , webhookInfoText = """Webhooks execute http request upon certain events in docspell.
+"""
+    , dueItemsInfoText = """Docspell can notify you once the due dates of your items come closer.  """
+    , periodicQueryInfoText = "You can define a custom query that gets executed periodically."
+    , channels = "通知チャンネル"
+    , channelInfoText = "Channels are used to send notification messages."
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , changePasswordForm = Messages.Comp.ChangePasswordForm.pt
+    , uiSettingsManage = Messages.Comp.UiSettingsManage.pt
+    , emailSettingsManage = Messages.Comp.EmailSettingsManage.pt
+    , imapSettingsManage = Messages.Comp.ImapSettingsManage.pt
+    , notificationManage = Messages.Comp.DueItemsTaskManage.pt tz
+    , scanMailboxManage = Messages.Comp.ScanMailboxManage.pt tz
+    , notificationHookManage = Messages.Comp.NotificationHookManage.pt
+    , periodicQueryTask = Messages.Comp.PeriodicQueryTaskManage.pt tz
+    , channelManage = Messages.Comp.NotificationChannelManage.pt
+    , otpSetup = Messages.Comp.OtpSetup.pt tz
+    , userSettings = "Configurações do Usuário"
+    , uiSettings = "Configurações da Interface"
+    , notifications = "Notificações"
+    , scanMailbox = "Varredura da Caixa de E-mail"
+    , emailSettingSmtp = "Configurações de E-Mail (SMTP)"
+    , emailSettingImap = "Configurações de E-Mail (IMAP)"
+    , changePassword = "Alterar Senha"
+    , channelSettings = "Canais de Notificação"
+    , uiSettingsInfo =
+        "Estas configurações afetam apenas a interface web. As configurações podem ser salvas no coletivo ou no seu usuário pessoal. As configurações pessoais têm preferência quando ambos os valores existirem."
+    , scanMailboxInfo1 =
+        "O Docspell pode varrer pastas da sua caixa de e-mail para importar seus e-mails. "
+            ++ "You need to provide a connection in "
+            ++ "your e-mail (imap) settings."
+    , scanMailboxInfo2 =
+        """
+            O Docspell percorre todas as pastas configuradas e importa
+            os e-mails que correspondem aos critérios de busca. Os e-mails são ignorados se
+            tiverem sido importados em uma execução anterior e os itens
+            correspondentes ainda existirem. Após enviar um e-mail para o Docspell,
+            você pode optar por movê-lo para outra pasta, excluí-lo
+            ou simplesmente deixá-lo lá. Neste último caso, você deve
+            ajustar o agendamento para evitar ler os mesmos e-mails
+            novamente."""
+    , otpMenu = "Autenticação de Dois Fatores"
+    , dueItems = "Consulta de Itens Pendentes"
+    , notificationInfoText = """
+
+O Docspell pode enviar mensagens de notificação em vários eventos. Você pode
+escolher entre estes canais para enviar mensagens:
+[Matrix](https://matrix.org), [Gotify](https://gotify.net) ou E-Mail.
+Por fim, você pode enviar uma requisição http simples com os detalhes do evento em
+seu payload.
+
+Além disso, você pode configurar consultas que são executadas periodicamente.
+Os resultados são enviados como uma mensagem de notificação.
+
+Uma configuração de notificação precisa de pelo menos um canal de comunicação, que
+deve ser criado previamente.
+
+"""
+    , webhookInfoText = """Os Webhooks executam requisições http mediante determinados eventos no docspell.
+"""
+    , dueItemsInfoText = """O Docspell pode notificar você quando as datas de vencimento dos seus itens se aproximarem.  """
+    , periodicQueryInfoText = "Você pode definir uma consulta personalizada que é executada periodicamente."
+    , channels = "Canais de notificação"
+    , channelInfoText = "Os canais são usados para enviar mensagens de notificação."
     }

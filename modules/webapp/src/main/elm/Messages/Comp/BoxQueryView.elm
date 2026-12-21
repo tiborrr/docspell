@@ -5,7 +5,8 @@
 -}
 
 
-module Messages.Comp.BoxQueryView exposing (Texts, de, fr, gb)
+module Messages.Comp.BoxQueryView exposing (Texts, de, fr
+    , ja, gb, pt)
 
 import Data.ItemTemplate as IT
 import Data.TimeZone exposing (TimeZone)
@@ -70,4 +71,34 @@ fr tz =
         , directionLabel = Messages.Data.Direction.fr
         }
     , itemColumn = Messages.Data.ItemColumn.fr
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { httpError = Messages.Comp.HttpError.ja
+    , errorOccurred = "データの取得中にエラーが発生しました。"
+    , basics = Messages.Basics.ja
+    , noResults = "アイテムが見つかりません。"
+    , templateCtx =
+        { dateFormatLong = DF.formatDateLong Messages.UiLanguage.Japanese tz
+        , dateFormatShort = DF.formatDateShort Messages.UiLanguage.Japanese tz
+        , directionLabel = Messages.Data.Direction.ja
+        }
+    , itemColumn = Messages.Data.ItemColumn.ja
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { httpError = Messages.Comp.HttpError.pt
+    , errorOccurred = "Erro ao recuperar dados."
+    , basics = Messages.Basics.pt
+    , noResults = "Nenhum item encontrado."
+    , templateCtx =
+        { dateFormatLong = DF.formatDateLong Messages.UiLanguage.Portuguese tz
+        , dateFormatShort = DF.formatDateShort Messages.UiLanguage.Portuguese tz
+        , directionLabel = Messages.Data.Direction.pt
+        }
+    , itemColumn = Messages.Data.ItemColumn.pt
     }

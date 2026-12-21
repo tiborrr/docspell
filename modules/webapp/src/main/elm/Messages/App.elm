@@ -9,7 +9,9 @@ module Messages.App exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 
@@ -77,4 +79,38 @@ fr =
     , help = "Aide"
     , newItemsArrived = "De nouveaux documents sont arrivés!"
     , dashboard = "Tableau de bord"
+    }
+
+
+ja : Texts
+ja =
+    { collectiveProfile = "団体プロフィール"
+    , userProfile = "ユーザープロフィール"
+    , lightDark = "ライト/ダーク"
+    , logout = "ログアウト"
+    , items = "アイテム"
+    , manageData = "データの管理"
+    , uploadFiles = "ファイルのアップロード"
+    , processingQueue = "処理キュー"
+    , newInvites = "新しい招待"
+    , help = "ヘルプ"
+    , newItemsArrived = "新しいアイテムが届きました！"
+    , dashboard = "ダッシュボード"
+    }
+
+
+pt : Texts
+pt =
+    { collectiveProfile = "Perfil do Coletivo"
+    , userProfile = "Perfil do Usuário"
+    , lightDark = "Claro/Escuro"
+    , logout = "Sair"
+    , items = "Itens"
+    , manageData = "Gerenciar Dados"
+    , uploadFiles = "Enviar Arquivos"
+    , processingQueue = "Fila de Processamento"
+    , newInvites = "Novos convites"
+    , help = "Ajuda"
+    , newItemsArrived = "Novos itens chegaram!"
+    , dashboard = "Painel"
     }

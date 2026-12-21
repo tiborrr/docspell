@@ -9,7 +9,9 @@ module Messages.Comp.CollectiveSettingsForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.Language exposing (Language)
@@ -153,4 +155,74 @@ fr tz =
     , emptyTrash = "Vider la corbeille"
     , passwords = "Mots de passe"
     , passwordsInfo = "Ces mots de passes sont utilisés pour le traitement des PDF encryptés. Veuillez noter qu'ils sont stockés dans la base de donnée en **clair**!"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , classifierSettingsForm = Messages.Comp.ClassifierSettingsForm.ja tz
+    , emptyTrashForm = Messages.Comp.EmptyTrashForm.ja tz
+    , httpError = Messages.Comp.HttpError.ja
+    , save = "保存"
+    , saveSettings = "設定を保存"
+    , documentLanguage = "文書の言語"
+    , documentLanguageHelp = "ドキュメントの言語です。これはテキスト認識 (OCR) やテキスト分析に役立ちます。"
+    , integrationEndpoint = "統合エンドポイント"
+    , integrationEndpointLabel = "統合エンドポイントを有効にする"
+    , integrationEndpointHelp =
+        "統合エンドポイントにより、(ローカル)アプリケーションからファイルの送信が可能になります。 "
+            ++ "コレクティブに対して無効にすることができます。"
+    , fulltextSearch = "全文検索"
+    , reindexAllData = "全データの再インデックス"
+    , reindexAllDataHelp =
+        "全文インデックスをクリアし、すべてのデータを再インデックスするタスクを開始します。"
+            ++ "誤った再インデックスを防ぐため、ボタンをクリックする前にOKと入力する必要があります。"
+    , autoTagging = "自動タグ付け"
+    , startNow = "今すぐ開始"
+    , languageLabel = Messages.Data.Language.ja
+    , classifierTaskStarted = "分類タスクを開始しました。"
+    , emptyTrashTaskStarted = "ゴミ箱の削除タスクを開始しました。"
+    , emptyTrashStartInvalidForm = "ゴミ箱を空にするフォームにエラーがあります。"
+    , fulltextReindexSubmitted = "全文の再インデックスを開始しました。"
+    , fulltextReindexOkMissing =
+        "データの再インデックスを開始する場合は、フィールドにOKと入力してください。"
+    , emptyTrash = "ゴミ箱を空にする"
+    , passwords = "パスワード"
+    , passwordsInfo = "これらのパスワードは、暗号化されたPDFを処理する際に使用されます。これらはデータベースに**プレーンテキスト**として保存されることに注意してください！"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , classifierSettingsForm = Messages.Comp.ClassifierSettingsForm.pt tz
+    , emptyTrashForm = Messages.Comp.EmptyTrashForm.pt tz
+    , httpError = Messages.Comp.HttpError.pt
+    , save = "Salvar"
+    , saveSettings = "Salvar configurações"
+    , documentLanguage = "Idioma do documento"
+    , documentLanguageHelp = "O idioma dos seus documentos. Isso auxilia no reconhecimento de texto (OCR) e na análise de texto."
+    , integrationEndpoint = "Endpoint de integração"
+    , integrationEndpointLabel = "Habilitar endpoint de integração"
+    , integrationEndpointHelp =
+        "O endpoint de integração permite que aplicativos (locais) enviem arquivos. "
+            ++ "You can choose to disable it for your collective."
+    , fulltextSearch = "Busca em texto completo"
+    , reindexAllData = "Reindexar todos os dados"
+    , reindexAllDataHelp =
+        "Isso inicia uma tarefa que limpa o índice de texto completo e reindexa todos os seus dados novamente."
+            ++ "You must type OK before clicking the button to avoid accidental re-indexing."
+    , autoTagging = "Etiquetagem automática"
+    , startNow = "Iniciar agora"
+    , languageLabel = Messages.Data.Language.pt
+    , classifierTaskStarted = "Tarefa do classificador iniciada."
+    , emptyTrashTaskStarted = "Tarefa de esvaziamento da lixeira iniciada."
+    , emptyTrashStartInvalidForm = "O formulário para esvaziar a lixeira contém erros."
+    , fulltextReindexSubmitted = "Reindexação de texto completo iniciada."
+    , fulltextReindexOkMissing =
+        "Por favor, digite OK no campo se realmente deseja iniciar a reindexação dos seus dados."
+    , emptyTrash = "Esvaziar lixeira"
+    , passwords = "Senhas"
+    , passwordsInfo = "Estas senhas são usadas quando PDFs criptografados estão sendo processados. Observe que elas são armazenadas no banco de dados como **texto sem formatação**!"
     }

@@ -9,7 +9,9 @@ module Messages.Comp.ItemMail exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -89,4 +91,42 @@ fr =
     , sendLabel = "Envoyer"
     , moreRecipients = "Plus…"
     , lessRecipients = "Moins…"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , selectConnection = "接続を選択..."
+    , sendVia = "送信方法"
+    , recipients = "宛先"
+    , ccRecipients = "CC"
+    , bccRecipients = "BCC"
+    , subject = "件名"
+    , body = "本文"
+    , includeAllAttachments = "すべての項目の添付ファイルを含める"
+    , connectionMissing = "E-Mail接続が設定されていません。ユーザー設定から追加してください。"
+    , sendLabel = "送信"
+    , moreRecipients = "もっと見る…"
+    , lessRecipients = "閉じる…"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , selectConnection = "Selecionar conexão..."
+    , sendVia = "Enviar via"
+    , recipients = "Destinatário(s)"
+    , ccRecipients = "CC"
+    , bccRecipients = "CCO"
+    , subject = "Assunto"
+    , body = "Corpo da mensagem"
+    , includeAllAttachments = "Incluir todos os anexos do item"
+    , connectionMissing = "Nenhuma conexão de e-mail configurada. Vá para as configurações do usuário para adicionar uma."
+    , sendLabel = "Enviar"
+    , moreRecipients = "Mais…"
+    , lessRecipients = "Menos…"
     }

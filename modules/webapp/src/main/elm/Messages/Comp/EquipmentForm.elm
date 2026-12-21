@@ -9,7 +9,9 @@ module Messages.Comp.EquipmentForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.EquipmentUse exposing (EquipmentUse)
@@ -57,4 +59,26 @@ fr =
     , useNotSuggestions = "Ignorer dans les suggestions."
     , equipmentUseLabel = Messages.Data.EquipmentUse.fr
     , notes = "Notes"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , use = "使用"
+    , useAsConcerning = "関連機器として使用"
+    , useNotSuggestions = "提案には使用しないでください。"
+    , equipmentUseLabel = Messages.Data.EquipmentUse.ja
+    , notes = "備考"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , use = "Uso"
+    , useAsConcerning = "Usar como equipamento referenciado"
+    , useNotSuggestions = "Não usar para sugestões."
+    , equipmentUseLabel = Messages.Data.EquipmentUse.pt
+    , notes = "Observações"
     }

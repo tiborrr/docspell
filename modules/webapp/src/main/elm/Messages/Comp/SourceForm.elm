@@ -9,7 +9,9 @@ module Messages.Comp.SourceForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.Language exposing (Language)
@@ -135,4 +137,66 @@ Les filtre 'glob' peuvent être combinés avec OR, comme cela:
             ++ "par défaut du groupe est utilisée, si rien n'est spécifié ici."
     , languageLabel = Messages.Data.Language.fr
     , attachmentsOnly = "Importer uniquement les pièces-jointes pour les mails."
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , tagDropdown = Messages.Comp.TagDropdown.ja
+    , description = "説明"
+    , enabled = "有効"
+    , priority = "優先度"
+    , priorityInfo = "アップロードされたファイルを処理する際にスケジューラで使用される優先度です。"
+    , metadata = "メタデータ"
+    , metadataInfoText = "ここに指定したメタデータは、アップロードされる各アイテムに自動的に付与されます。 "
+            ++ "through this source, unless it is overriden in the upload request meta data. "
+            ++ "Tags from the request are added to those defined here."
+    , folderInfo = "アイテムを自動的に格納するフォルダを選択してください。"
+    , tagsInfo = "アイテムに適用するタグを選択してください。"
+    , fileFilter = "ファイルフィルター"
+    , fileFilterInfo = """
+
+Specify a file glob to filter files when uploading archives
+(e.g. for email and zip). For example, to only extract pdf files:
+`*.pdf`. Globs can be combined via OR, like this: `*.pdf|mail.html`.
+
+"""
+    , language = "言語"
+    , languageInfo = "テキストの抽出と分析に使用されます。コレクションの "
+            ++ "指定しない場合は、コレクションの既定言語が使われます。"
+    , languageLabel = Messages.Data.Language.ja
+    , attachmentsOnly = "メールの添付ファイルのみをインポート"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , tagDropdown = Messages.Comp.TagDropdown.pt
+    , description = "Descrição"
+    , enabled = "Habilitado"
+    , priority = "Prioridade"
+    , priorityInfo = "A prioridade usada pelo agendador ao processar arquivos enviados."
+    , metadata = "Metadados"
+    , metadataInfoText =
+        "Os metadados especificados aqui são anexados automaticamente a cada item enviado por "
+            ++ "esta fonte, a menos que sejam sobrescritos nos metadados da solicitação de envio. "
+            ++ "As etiquetas da solicitação são adicionadas às definidas aqui."
+    , folderInfo = "Escolha uma pasta para colocar os itens automaticamente."
+    , tagsInfo = "Escolha as etiquetas que devem ser aplicadas aos itens."
+    , fileFilter = "Filtro de arquivos"
+    , fileFilterInfo = """
+
+Especifique um padrão de arquivo (glob) para filtrar arquivos ao enviar arquivos compactados
+(ex.: para e-mail e zip). Por exemplo, para extrair apenas arquivos pdf:
+`*.pdf`. Os padrões podem ser combinados via OU, assim: `*.pdf|mail.html`.
+
+"""
+    , language = "Idioma"
+    , languageInfo =
+        "Usado para extração e análise de texto. O idioma padrão "
+            ++ "do coletivo será usado se não for especificado aqui."
+    , languageLabel = Messages.Data.Language.pt
+    , attachmentsOnly = "Importar somente anexos de e-mails"
     }

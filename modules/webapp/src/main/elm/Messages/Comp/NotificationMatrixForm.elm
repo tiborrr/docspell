@@ -9,7 +9,9 @@ module Messages.Comp.NotificationMatrixForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -47,4 +49,22 @@ fr =
     , homeServer = "URL du homeserver"
     , roomId = "Room ID"
     , accessKey = "Token d'accès"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , homeServer = "Homeserver URL"
+    , roomId = "ルームID"
+    , accessKey = "アクセストークン"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , homeServer = "URL do homeserver"
+    , roomId = "ID da sala"
+    , accessKey = "Token de acesso"
     }

@@ -9,7 +9,9 @@ module Messages.Page.Register exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -93,4 +95,44 @@ fr =
     , registrationSuccessful = "Inscription accomplie."
     , passwordsDontMatch = "Les mots de passe ne correspondent pas."
     , allFieldsRequired = "Tous les champs sont requis !"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , signupToDocspell = "Docspellに登録する"
+    , collectiveId = "Collective ID"
+    , collective = "コレクション"
+    , userLogin = "ユーザーログイン"
+    , username = "ユーザー名"
+    , password = "パスワード"
+    , passwordRepeat = "パスワード（再入力）"
+    , invitationKey = "招待キー"
+    , alreadySignedUp = "すでに登録済みですか？"
+    , signIn = "サインイン"
+    , registrationSuccessful = "登録が完了しました。"
+    , passwordsDontMatch = "パスワードが一致しません。"
+    , allFieldsRequired = "すべての項目を入力してください！"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , signupToDocspell = "Cadastre-se no Docspell"
+    , collectiveId = "ID do Coletivo"
+    , collective = "Coletivo"
+    , userLogin = "Login de usuário"
+    , username = "Nome de usuário"
+    , password = "Senha"
+    , passwordRepeat = "Senha (repetir)"
+    , invitationKey = "Chave de convite"
+    , alreadySignedUp = "Já é cadastrado?"
+    , signIn = "Entrar"
+    , registrationSuccessful = "Cadastro realizado com sucesso."
+    , passwordsDontMatch = "As senhas não coincidem."
+    , allFieldsRequired = "Todos os campos são obrigatórios!"
     }

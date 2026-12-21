@@ -9,7 +9,9 @@ module Messages.Comp.BookmarkManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -79,4 +81,36 @@ fr =
     , correctFormErrors = "Veuillez corriger les erreurs du formulaire"
     , userBookmarks = "Favoris personnels"
     , collectiveBookmarks = "Favoris de groupe"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , bookmarkTable = Messages.Comp.BookmarkTable.ja
+    , bookmarkForm = Messages.Comp.BookmarkQueryForm.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , newBookmark = "新しいブックマーク"
+    , reallyDeleteBookmark = "このブックマークを本当に削除しますか？"
+    , createNewBookmark = "新しいブックマークを作成"
+    , deleteThisBookmark = "このブックマークを削除"
+    , correctFormErrors = "フォームの入力内容を修正してください。"
+    , userBookmarks = "個人のブックマーク"
+    , collectiveBookmarks = "共有のブックマーク"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , bookmarkTable = Messages.Comp.BookmarkTable.pt
+    , bookmarkForm = Messages.Comp.BookmarkQueryForm.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , newBookmark = "Novo favorito"
+    , reallyDeleteBookmark = "Deseja realmente excluir este favorito?"
+    , createNewBookmark = "Criar novo favorito"
+    , deleteThisBookmark = "Excluir este favorito"
+    , correctFormErrors = "Por favor, corrija os erros no formulário."
+    , userBookmarks = "Favoritos pessoais"
+    , collectiveBookmarks = "Favoritos do coletivo"
     }

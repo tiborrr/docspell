@@ -9,7 +9,9 @@ module Messages.Comp.SourceManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -128,4 +130,63 @@ fr =
     , deleteThisSource = "Supprimer cette source"
     , errorGeneratingQR = "Erreur lors de la génération du  QR Code"
     , correctFormErrors = "Veuillez corriger les erreurs du formulaire."
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , sourceTable = Messages.Comp.SourceTable.ja
+    , sourceForm = Messages.Comp.SourceForm.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , addSourceUrl = "ソースURLを追加"
+    , newSource = "新規ソース"
+    , publicUploads = "公開アップロード"
+    , sourceInfoText = "このソースは、誰でもファイルを送信するために使用できるURLを定義します： "
+            ++ "you. There is a web page that you can share or the API url can be used "
+            ++ "with other clients."
+    , itemsCreatedInfo =
+        \n ->
+            "There have been "
+                ++ String.fromInt n
+                ++ " items created through this source."
+    , publicUploadPage = "公開アップロードページ"
+    , copyToClipboard = "クリップボードにコピー"
+    , openInNewTab = "新しいタブ/ウィンドウで開く"
+    , publicUploadUrl = "公開APIアップロードURL"
+    , reallyDeleteSource = "本当にこのソースを削除しますか？"
+    , createNewSource = "新規ソースを作成"
+    , deleteThisSource = "このソースを削除"
+    , errorGeneratingQR = "QRコードの生成エラー"
+    , correctFormErrors = "フォーム内のエラーを修正してください。"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , sourceTable = Messages.Comp.SourceTable.pt
+    , sourceForm = Messages.Comp.SourceForm.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , addSourceUrl = "Adicionar uma URL de fonte"
+    , newSource = "Nova fonte"
+    , publicUploads = "Uploads Públicos"
+    , sourceInfoText =
+        "Esta fonte define URLs que podem ser usadas por qualquer pessoa para "
+            ++ "lhe enviar arquivos. Existe uma página web que pode ser compartilhada, "
+            ++ "ou a URL da API pode ser usada com outros clientes."
+    , itemsCreatedInfo =
+        \n ->
+            "Foram criados "
+                ++ String.fromInt n
+                ++ " itens por meio desta fonte."
+    , publicUploadPage = "Página de Upload Público"
+    , copyToClipboard = "Copiar para a área de transferência"
+    , openInNewTab = "Abrir em nova aba/janela"
+    , publicUploadUrl = "URL da API de Upload Público"
+    , reallyDeleteSource = "Deseja realmente excluir esta fonte?"
+    , createNewSource = "Criar nova fonte"
+    , deleteThisSource = "Excluir esta fonte"
+    , errorGeneratingQR = "Erro ao gerar QR Code"
+    , correctFormErrors = "Por favor, corrija os erros no formulário."
     }

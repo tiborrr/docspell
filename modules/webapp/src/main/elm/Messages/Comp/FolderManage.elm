@@ -9,7 +9,9 @@ module Messages.Comp.FolderManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -58,4 +60,26 @@ fr tz =
     , showOwningFoldersOnly = "Afficher seulement les dossiers dont vous êtes propriétaire"
     , createNewFolder = "Créer un nouveau dossier"
     , newFolder = "Nouveau dossier"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , folderDetail = Messages.Comp.FolderDetail.ja
+    , folderTable = Messages.Comp.FolderTable.ja tz
+    , showOwningFoldersOnly = "所有フォルダーのみを表示"
+    , createNewFolder = "新しいフォルダを作成"
+    , newFolder = "新しいフォルダ"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , folderDetail = Messages.Comp.FolderDetail.pt
+    , folderTable = Messages.Comp.FolderTable.pt tz
+    , showOwningFoldersOnly = "Mostrar apenas pastas próprias"
+    , createNewFolder = "Criar nova pasta"
+    , newFolder = "Nova pasta"
     }

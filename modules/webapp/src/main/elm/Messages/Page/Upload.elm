@@ -9,7 +9,9 @@ module Messages.Page.Upload exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Comp.UploadForm
@@ -35,4 +37,16 @@ de =
 fr : Texts
 fr =
     { uploadForm = Messages.Comp.UploadForm.fr
+    }
+
+
+ja : Texts
+ja =
+    { uploadForm = Messages.Comp.UploadForm.ja
+    }
+
+
+pt : Texts
+pt =
+    { uploadForm = Messages.Comp.UploadForm.pt
     }

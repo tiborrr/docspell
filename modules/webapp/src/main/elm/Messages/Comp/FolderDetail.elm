@@ -9,7 +9,9 @@ module Messages.Comp.FolderDetail exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Http
@@ -89,4 +91,42 @@ fr =
     , folderCreated = "Dossier créé"
     , nameChangeSuccessful = "Nom modifié"
     , deleteSuccessful = "Dossier supprimé"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , reallyDeleteThisFolder = "このフォルダを本当に削除しますか？"
+    , autoOwnerInfo = "新しいフォルダの所有者は自動的にあなたに設定されました。"
+    , modifyInfo = "名前の変更やメンバーの追加・削除で、このフォルダを編集できます。"
+    , notOwnerInfo = "あなたは acest フォルダの所有者ではないため、編集できません。"
+    , members = "メンバー"
+    , addMember = "新しいメンバーを追加"
+    , add = "追加"
+    , removeMember = "このメンバーを削除"
+    , deleteThisFolder = "このフォルダを削除"
+    , folderCreated = "フォルダを作成しました。"
+    , nameChangeSuccessful = "名前を変更しました。"
+    , deleteSuccessful = "フォルダを削除しました。"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , reallyDeleteThisFolder = "Deseja realmente excluir esta pasta?"
+    , autoOwnerInfo = "Você foi definido automaticamente como proprietário desta nova pasta."
+    , modifyInfo = "Modifique esta pasta alterando o nome ou adicionando/removendo membros."
+    , notOwnerInfo = "Você não é o proprietário desta pasta e, portanto, não tem permissão para editá-la."
+    , members = "Membros"
+    , addMember = "Adicionar novo membro"
+    , add = "Adicionar"
+    , removeMember = "Remover este membro"
+    , deleteThisFolder = "Excluir esta pasta"
+    , folderCreated = "A pasta foi criada."
+    , nameChangeSuccessful = "O nome foi alterado."
+    , deleteSuccessful = "A pasta foi excluída."
     }

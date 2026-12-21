@@ -9,7 +9,9 @@ module Messages.Comp.UserTable exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -66,4 +68,30 @@ fr tz =
     , logins = "Connexions"
     , lastLogin = "Dernière connexion"
     , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.French tz
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , login = "ログイン"
+    , state = "状態"
+    , source = "タイプ"
+    , email = "E-Mail"
+    , logins = "ログイン情報"
+    , lastLogin = "最終ログイン"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Japanese tz
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , login = "Login"
+    , state = "Status"
+    , source = "Tipo"
+    , email = "E-mail"
+    , logins = "Acessos"
+    , lastLogin = "Último acesso"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Portuguese tz
     }

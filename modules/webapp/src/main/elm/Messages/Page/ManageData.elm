@@ -9,7 +9,9 @@ module Messages.Page.ManageData exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -97,4 +99,42 @@ fr tz =
     , bookmarks = "Favoris"
     , addonArchives = "Addons"
     , addonRunConfigs = "Addon Run Configurations"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , tagManage = Messages.Comp.TagManage.ja
+    , equipmentManage = Messages.Comp.EquipmentManage.ja
+    , orgManage = Messages.Comp.OrgManage.ja
+    , personManage = Messages.Comp.PersonManage.ja
+    , folderManage = Messages.Comp.FolderManage.ja tz
+    , customFieldManage = Messages.Comp.CustomFieldManage.ja tz
+    , bookmarkManage = Messages.Comp.BookmarkManage.ja
+    , addonArchiveManage = Messages.Comp.AddonArchiveManage.ja
+    , addonRunConfigManage = Messages.Comp.AddonRunConfigManage.ja tz
+    , manageData = "データを管理"
+    , bookmarks = "ブックマーク"
+    , addonArchives = "アドオン"
+    , addonRunConfigs = "アドオン実行設定"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , tagManage = Messages.Comp.TagManage.pt
+    , equipmentManage = Messages.Comp.EquipmentManage.pt
+    , orgManage = Messages.Comp.OrgManage.pt
+    , personManage = Messages.Comp.PersonManage.pt
+    , folderManage = Messages.Comp.FolderManage.pt tz
+    , customFieldManage = Messages.Comp.CustomFieldManage.pt tz
+    , bookmarkManage = Messages.Comp.BookmarkManage.pt
+    , addonArchiveManage = Messages.Comp.AddonArchiveManage.pt
+    , addonRunConfigManage = Messages.Comp.AddonRunConfigManage.pt tz
+    , manageData = "Gerenciar dados"
+    , bookmarks = "Favoritos"
+    , addonArchives = "Extensões"
+    , addonRunConfigs = "Configurações de execução de extensões"
     }

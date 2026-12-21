@@ -5,7 +5,8 @@
 -}
 
 
-module Messages.Comp.ItemLinkForm exposing (Texts, de, fr, gb)
+module Messages.Comp.ItemLinkForm exposing (Texts, de, fr
+    , ja, gb, pt)
 
 import Data.Direction exposing (Direction)
 import Data.TimeZone exposing (TimeZone)
@@ -53,4 +54,24 @@ fr tz =
     , directionLabel = Messages.Data.Direction.fr
     , itemSearchInput = Messages.Comp.ItemSearchInput.fr
     , httpError = Messages.Comp.HttpError.fr
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { dateFormatLong = DF.formatDateLong Japanese tz
+    , dateFormatShort = DF.formatDateShort Japanese tz
+    , directionLabel = Messages.Data.Direction.ja
+    , itemSearchInput = Messages.Comp.ItemSearchInput.ja
+    , httpError = Messages.Comp.HttpError.ja
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { dateFormatLong = DF.formatDateLong Portuguese tz
+    , dateFormatShort = DF.formatDateShort Portuguese tz
+    , directionLabel = Messages.Data.Direction.pt
+    , itemSearchInput = Messages.Comp.ItemSearchInput.pt
+    , httpError = Messages.Comp.HttpError.pt
     }

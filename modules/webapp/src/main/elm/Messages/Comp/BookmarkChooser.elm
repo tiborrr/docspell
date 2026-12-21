@@ -9,7 +9,9 @@ module Messages.Comp.BookmarkChooser exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.AccountScope exposing (AccountScope(..))
@@ -49,4 +51,22 @@ fr =
     , userLabel = Messages.Data.AccountScope.fr User
     , collectiveLabel = Messages.Data.AccountScope.fr Collective
     , shareLabel = "Partages"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , userLabel = Messages.Data.AccountScope.ja User
+    , collectiveLabel = Messages.Data.AccountScope.ja Collective
+    , shareLabel = "共有"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , userLabel = Messages.Data.AccountScope.pt User
+    , collectiveLabel = Messages.Data.AccountScope.pt Collective
+    , shareLabel = "Compartilhamentos"
     }

@@ -9,7 +9,9 @@ module Messages.Comp.AddonRunConfigManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -76,4 +78,32 @@ fr tz =
     , createNewAddonRunConfig = "Créer un nouveau favori"
     , deleteThisAddonRunConfig = "Supprimer ce favori"
     , correctFormErrors = "Veuillez corriger les erreurs du formulaire"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , addonArchiveTable = Messages.Comp.AddonRunConfigTable.ja
+    , addonArchiveForm = Messages.Comp.AddonRunConfigForm.ja tz
+    , httpError = Messages.Comp.HttpError.ja
+    , newAddonRunConfig = "新規"
+    , reallyDeleteAddonRunConfig = "この実行設定を本当に削除しますか？"
+    , createNewAddonRunConfig = "新しい実行設定を作成"
+    , deleteThisAddonRunConfig = "この実行構成を削除"
+    , correctFormErrors = "フォームの誤りを修正してください。"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , addonArchiveTable = Messages.Comp.AddonRunConfigTable.pt
+    , addonArchiveForm = Messages.Comp.AddonRunConfigForm.pt tz
+    , httpError = Messages.Comp.HttpError.pt
+    , newAddonRunConfig = "Novo"
+    , reallyDeleteAddonRunConfig = "Deseja realmente excluir esta configuração de execução?"
+    , createNewAddonRunConfig = "Criar uma nova configuração de execução"
+    , deleteThisAddonRunConfig = "Excluir esta configuração de execução"
+    , correctFormErrors = "Por favor, corrija os erros no formulário."
     }

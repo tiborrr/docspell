@@ -9,7 +9,9 @@ module Messages.Comp.ItemDetail.ConfirmModal exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -106,4 +108,59 @@ fr =
         "Confirmer la suppression du document ? Il pourra être récupéré via la corbeille pendant un temps."
     , confirmDeleteFile = "Confirmer la suppresion de ce fichier ?"
     , confirmDeleteAllFiles = "Confirmer la suppresion de tous ces fichiers ?"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , confirmReprocessItem =
+        \state ->
+            if state == "created" then
+                "Reprocessing this item may change its metadata, "
+                    ++ "since it is unconfirmed. Do you want to proceed?"
+
+            else
+                "Reprocessing this item will not change its metadata, "
+                    ++ "since it has been confirmed. Do you want to proceed?"
+    , confirmReprocessFile =
+        \state ->
+            if state == "created" then
+                "Reprocessing this file may change metadata of "
+                    ++ "this item, since it is unconfirmed. Do you want to proceed?"
+
+            else
+                "Reprocessing this file will not change metadata of "
+                    ++ "this item, since it has been confirmed. Do you want to proceed?"
+    , confirmDeleteItem = "本当にこの項目をゴミ箱に移動しますか？一定期間内であればゴミ箱から復元可能です。"
+    , confirmDeleteFile = "本当にこのファイルを削除しますか？"
+    , confirmDeleteAllFiles = "本当にこれらのファイルをすべて削除しますか？"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , confirmReprocessItem =
+        \state ->
+            if state == "created" then
+                "Reprocessar este item pode alterar seus metadados, "
+                    ++ "pois ele não está confirmado. Deseja prosseguir?"
+
+            else
+                "Reprocessar este item não alterará seus metadados, "
+                    ++ "pois ele já foi confirmado. Deseja prosseguir?"
+    , confirmReprocessFile =
+        \state ->
+            if state == "created" then
+                "Reprocessar este arquivo pode alterar os metadados "
+                    ++ "deste item, pois ele não está confirmado. Deseja prosseguir?"
+
+            else
+                "Reprocessar este arquivo não alterará os metadados "
+                    ++ "deste item, pois ele já foi confirmado. Deseja prosseguir?"
+    , confirmDeleteItem =
+        "Deseja realmente mover este item para a lixeira? Ele poderá ser restaurado por algum tempo."
+    , confirmDeleteFile = "Deseja realmente excluir este arquivo?"
+    , confirmDeleteAllFiles = "Deseja realmente excluir estes arquivos?"
     }

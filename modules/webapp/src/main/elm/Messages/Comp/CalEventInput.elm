@@ -9,7 +9,9 @@ module Messages.Comp.CalEventInput exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -79,4 +81,36 @@ fr tz =
     , next = "Suivant"
     , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.French tz
     , httpError = Messages.Comp.HttpError.fr
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { weekday = "曜日"
+    , year = "年"
+    , month = "月"
+    , day = "曜日"
+    , hour = "時"
+    , minute = "分"
+    , error = "エラー"
+    , schedule = "スケジュール"
+    , next = "次へ"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Japanese tz
+    , httpError = Messages.Comp.HttpError.ja
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { weekday = "Dia da semana"
+    , year = "Ano"
+    , month = "Mês"
+    , day = "Dia"
+    , hour = "Hora"
+    , minute = "Minuto"
+    , error = "Erro"
+    , schedule = "Agendar"
+    , next = "Próxima"
+    , formatDateTime = DF.formatDateTimeLong Messages.UiLanguage.Portuguese tz
+    , httpError = Messages.Comp.HttpError.pt
     }

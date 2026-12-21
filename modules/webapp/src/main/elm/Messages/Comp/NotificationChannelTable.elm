@@ -41,3 +41,19 @@ fr =
     , eventType = Messages.Data.EventType.fr
     , channelType = "Type de canal"
     }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , eventType = Messages.Data.EventType.ja
+    , channelType = "チャネルの種類"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , eventType = Messages.Data.EventType.pt
+    , channelType = "Tipo de canal"
+    }

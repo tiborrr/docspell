@@ -9,7 +9,9 @@ module Messages.Comp.PeriodicQueryTaskManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -97,4 +99,44 @@ fr tz =
     , gotify = "Gotify"
     , email = "E-Mail"
     , httpRequest = "Requête HTTP"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , notificationForm = Messages.Comp.PeriodicQueryTaskForm.ja tz
+    , notificationTable = Messages.Comp.PeriodicQueryTaskList.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , channelType = Messages.Data.ChannelType.ja
+    , newTask = "新しいタスク"
+    , createNewTask = "新しい通知タスクを作成"
+    , taskCreated = "タスクを作成しました。"
+    , taskUpdated = "タスクを更新しました。"
+    , taskStarted = "タスクを開始しました。"
+    , taskDeleted = "タスクを削除しました。"
+    , matrix = "Matrix"
+    , gotify = "Gotify"
+    , email = "E-Mail"
+    , httpRequest = "HTTPリクエスト"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , notificationForm = Messages.Comp.PeriodicQueryTaskForm.pt tz
+    , notificationTable = Messages.Comp.PeriodicQueryTaskList.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , channelType = Messages.Data.ChannelType.pt
+    , newTask = "Nova Tarefa"
+    , createNewTask = "Criar uma nova tarefa de notificação"
+    , taskCreated = "Tarefa criada."
+    , taskUpdated = "Tarefa atualizada."
+    , taskStarted = "Tarefa iniciada."
+    , taskDeleted = "Tarefa excluída."
+    , matrix = "Matrix"
+    , gotify = "Gotify"
+    , email = "E-mail"
+    , httpRequest = "Requisição HTTP"
     }

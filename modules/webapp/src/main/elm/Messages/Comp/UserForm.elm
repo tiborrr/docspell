@@ -9,7 +9,9 @@ module Messages.Comp.UserForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -51,4 +53,24 @@ fr =
     , state = "Etat"
     , email = "E-Mail"
     , password = "Mot de passe"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , login = "ログイン"
+    , state = "状態"
+    , email = "メールアドレス"
+    , password = "パスワード"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , login = "Login"
+    , state = "Status"
+    , email = "E-mail"
+    , password = "Senha"
     }

@@ -9,7 +9,9 @@ module Messages.Comp.CustomFieldForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.CustomFieldType exposing (CustomFieldType)
@@ -119,4 +121,56 @@ fr =
     , fieldNameRequired = "Nom  requis."
     , fieldTypeRequired = "Type requis."
     , updateSuccessful = "Champs enregistré."
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , reallyDeleteField = "このカスタムフィールドを本当に削除しますか？"
+    , fieldTypeLabel = Messages.Data.CustomFieldType.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , createCustomField = "新しいカスタムフィールドを作成します。"
+    , modifyTypeWarning = "形式を変更すると、 "
+            ++ "result in invisible values in the ui, if they don't comply to the new format!"
+    , nameInfo = "名前はこのフィールドを一意に識別します。有効な "
+            ++ "identifier, not contain spaces or weird characters."
+    , fieldFormat = "フィールド形式"
+    , fieldFormatInfo = "フィールドには形式が必要です。値は以下で検証されます： "
+            ++ "according to this format."
+    , label = "ラベル"
+    , labelInfo = "このフィールドのユーザー定義ラベルです。これは、 "
+            ++ "this field in the ui. If not present, the name is used."
+    , deleteThisField = "このフィールドを削除"
+    , fieldNameRequired = "名前を入力してください。"
+    , fieldTypeRequired = "タイプを選択してください。"
+    , updateSuccessful = "フィールドを保存しました。"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , reallyDeleteField = "Deseja realmente excluir este campo personalizado?"
+    , fieldTypeLabel = Messages.Data.CustomFieldType.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , createCustomField = "Criar um novo campo personalizado."
+    , modifyTypeWarning =
+        "Observe que alterar o formato pode resultar em valores invisíveis na interface, caso eles não estejam de acordo com o novo formato!"
+            ++ "result in invisible values in the ui, if they don't comply to the new format!"
+    , nameInfo =
+        "O nome identifica este campo de forma exclusiva. Ele deve ser um identificador válido e não conter espaços nem caracteres especiais."
+            ++ "identifier, not contain spaces or weird characters."
+    , fieldFormat = "Formato do campo"
+    , fieldFormatInfo =
+        "Um campo deve ter um formato. Os valores são validados de acordo com este formato."
+            ++ "according to this format."
+    , label = "Rótulo"
+    , labelInfo =
+        "O rótulo definido pelo usuário para este campo. É usado para representar este campo na interface. Se não estiver presente, o nome será usado."
+            ++ "this field in the ui. If not present, the name is used."
+    , deleteThisField = "Excluir este campo"
+    , fieldNameRequired = "Um nome é obrigatório."
+    , fieldTypeRequired = "Um tipo é obrigatório."
+    , updateSuccessful = "O campo foi salvo."
     }

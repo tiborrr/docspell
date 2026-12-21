@@ -9,7 +9,9 @@ module Messages.Comp.BookmarkTable exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -39,4 +41,18 @@ fr : Texts
 fr =
     { basics = Messages.Basics.fr
     , user = "Utilisateur"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , user = "ユーザー"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , user = "Usuário"
     }

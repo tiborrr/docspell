@@ -9,6 +9,8 @@ module Messages.Comp.PeriodicQueryTaskList exposing
     ( Texts
     , de
     , gb
+    , ja
+    , pt
     )
 
 import Messages.Basics
@@ -41,4 +43,24 @@ de =
     , summary = "Kurzbeschreibung"
     , schedule = "Zeitplan"
     , connection = "Kanal"
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , channelType = Messages.Data.ChannelType.ja
+    , summary = "概要"
+    , schedule = "スケジュール"
+    , connection = "接続"
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , channelType = Messages.Data.ChannelType.pt
+    , summary = "Resumo"
+    , schedule = "Agendamento"
+    , connection = "Canal"
     }

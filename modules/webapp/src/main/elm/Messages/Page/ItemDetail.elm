@@ -9,7 +9,9 @@ module Messages.Page.ItemDetail exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -49,4 +51,22 @@ fr tz =
     , editForm = Messages.Comp.ItemDetail.EditForm.fr tz
     , editMetadata = "Editer les métadonnées"
     , collapseExpand = "Réduire/Etendre"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { itemDetail = Messages.Comp.ItemDetail.ja tz
+    , editForm = Messages.Comp.ItemDetail.EditForm.ja tz
+    , editMetadata = "メタデータを編集"
+    , collapseExpand = "折りたたみ/展開"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { itemDetail = Messages.Comp.ItemDetail.pt tz
+    , editForm = Messages.Comp.ItemDetail.EditForm.pt tz
+    , editMetadata = "Editar metadados"
+    , collapseExpand = "Recolher/Expandir"
     }

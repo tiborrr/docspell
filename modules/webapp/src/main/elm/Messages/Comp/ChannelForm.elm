@@ -9,7 +9,9 @@ module Messages.Comp.ChannelForm exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Basics
@@ -55,4 +57,24 @@ fr =
     , gotifyForm = Messages.Comp.NotificationGotifyForm.fr
     , mailForm = Messages.Comp.NotificationMailForm.fr
     , httpForm = Messages.Comp.NotificationHttpForm.fr
+    }
+
+
+ja : Texts
+ja =
+    { basics = Messages.Basics.ja
+    , matrixForm = Messages.Comp.NotificationMatrixForm.ja
+    , gotifyForm = Messages.Comp.NotificationGotifyForm.ja
+    , mailForm = Messages.Comp.NotificationMailForm.ja
+    , httpForm = Messages.Comp.NotificationHttpForm.ja
+    }
+
+
+pt : Texts
+pt =
+    { basics = Messages.Basics.pt
+    , matrixForm = Messages.Comp.NotificationMatrixForm.pt
+    , gotifyForm = Messages.Comp.NotificationGotifyForm.pt
+    , mailForm = Messages.Comp.NotificationMailForm.pt
+    , httpForm = Messages.Comp.NotificationHttpForm.pt
     }

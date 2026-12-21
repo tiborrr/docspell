@@ -9,7 +9,9 @@ module Messages.Page.SearchSideMenu exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Messages.Comp.ItemDetail.MultiEditMenu
@@ -60,4 +62,28 @@ fr =
     , multiEditHeader = "Multi-Edit"
     , multiEditInfo = "Veuillez noter qu'un changement ici, affecte immédiatement tous les documents sélectionnés à droite !"
     , close = "Fermer"
+    }
+
+
+ja : Texts
+ja =
+    { searchMenu = Messages.Comp.SearchMenu.ja
+    , multiEdit = Messages.Comp.ItemDetail.MultiEditMenu.ja
+    , editMode = "編集モード"
+    , resetSearchForm = "検索フォームをリセット"
+    , multiEditHeader = "一括編集"
+    , multiEditInfo = "注意：ここでの変更は、右側の選択されたすべてのアイテムに即座に反映されます！"
+    , close = "閉じる"
+    }
+
+
+pt : Texts
+pt =
+    { searchMenu = Messages.Comp.SearchMenu.pt
+    , multiEdit = Messages.Comp.ItemDetail.MultiEditMenu.pt
+    , editMode = "Modo de edição"
+    , resetSearchForm = "Redefinir formulário de busca"
+    , multiEditHeader = "Edição múltipla"
+    , multiEditInfo = "Note que uma alteração aqui afeta imediatamente todos os itens selecionados à direita!"
+    , close = "Fechar"
     }

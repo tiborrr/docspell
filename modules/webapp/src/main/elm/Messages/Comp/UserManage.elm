@@ -9,7 +9,9 @@ module Messages.Comp.UserManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -100,4 +102,46 @@ fr tz =
     , sentMails = "mails envoyés"
     , shares = "partages"
     , deleteFollowingData = "Les éléments suivants seront supprimés"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { userTable = Messages.Comp.UserTable.ja tz
+    , userForm = Messages.Comp.UserForm.ja
+    , basics = Messages.Basics.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , users = "ユーザー"
+    , newUser = "新しいユーザー"
+    , addNewUser = "新しいユーザーの追加"
+    , reallyDeleteUser = "このユーザーを本当に削除しますか？"
+    , createNewUser = "新しいユーザーを作成"
+    , deleteThisUser = "このユーザーを削除"
+    , pleaseCorrectErrors = "フォームの誤りを修正してください。"
+    , notDeleteCurrentUser = "現在ログインしているユーザーは削除できません。"
+    , folders = "フォルダ"
+    , sentMails = "送信済みメール"
+    , shares = "共有"
+    , deleteFollowingData = "以下のデータが削除されます"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { userTable = Messages.Comp.UserTable.pt tz
+    , userForm = Messages.Comp.UserForm.pt
+    , basics = Messages.Basics.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , users = "Usuários"
+    , newUser = "Novo usuário"
+    , addNewUser = "Adicionar novo usuário"
+    , reallyDeleteUser = "Deseja realmente excluir este usuário?"
+    , createNewUser = "Criar novo usuário"
+    , deleteThisUser = "Excluir este usuário"
+    , pleaseCorrectErrors = "Por favor, corrija os erros no formulário."
+    , notDeleteCurrentUser = "Você não pode excluir o usuário atualmente conectado."
+    , folders = "Pastas"
+    , sentMails = "e-mails enviados"
+    , shares = "compartilhamentos"
+    , deleteFollowingData = "Os seguintes dados serão excluídos"
     }

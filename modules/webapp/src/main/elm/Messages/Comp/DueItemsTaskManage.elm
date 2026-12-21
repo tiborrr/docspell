@@ -9,7 +9,9 @@ module Messages.Comp.DueItemsTaskManage exposing
     ( Texts
     , de
     , fr
+    , ja
     , gb
+    , pt
     )
 
 import Data.TimeZone exposing (TimeZone)
@@ -81,4 +83,36 @@ fr tz =
     , taskUpdated = "Tâche mise à jours"
     , taskStarted = "Tâche démarrée"
     , taskDeleted = "Tache supprimée"
+    }
+
+
+ja : TimeZone -> Texts
+ja tz =
+    { basics = Messages.Basics.ja
+    , notificationForm = Messages.Comp.DueItemsTaskForm.ja tz
+    , notificationTable = Messages.Comp.DueItemsTaskList.ja
+    , httpError = Messages.Comp.HttpError.ja
+    , channelType = Messages.Data.ChannelType.ja
+    , newTask = "新しいタスク"
+    , createNewTask = "新しい通知タスクを作成"
+    , taskCreated = "タスクを作成しました。"
+    , taskUpdated = "タスクを更新しました。"
+    , taskStarted = "タスクを開始しました。"
+    , taskDeleted = "タスクを削除しました。"
+    }
+
+
+pt : TimeZone -> Texts
+pt tz =
+    { basics = Messages.Basics.pt
+    , notificationForm = Messages.Comp.DueItemsTaskForm.pt tz
+    , notificationTable = Messages.Comp.DueItemsTaskList.pt
+    , httpError = Messages.Comp.HttpError.pt
+    , channelType = Messages.Data.ChannelType.pt
+    , newTask = "Nova tarefa"
+    , createNewTask = "Criar nova tarefa de notificação"
+    , taskCreated = "Tarefa criada."
+    , taskUpdated = "Tarefa atualizada."
+    , taskStarted = "Tarefa iniciada."
+    , taskDeleted = "Tarefa excluída."
     }
