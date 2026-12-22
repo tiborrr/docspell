@@ -1,0 +1,15 @@
+# New joex build on top of an image that already runs in production, so the
+# system tools (ocrmypdf, ghostscript, tesseract, fonts) stay exactly the same.
+#
+#   sbt joex/Universal/packageBin
+#   unzip -q modules/joex/target/universal/docspell-joex-<V>.zip -d /tmp/ctx
+#   mv /tmp/ctx/docspell-joex-<V> /tmp/ctx/docspell-joex
+#   docker build -f docker/Dockerfile.joex-update \
+#     --build-arg BASE=<registry>/joex:<running-version> --build-arg DOCSPELL_VERSION=<V> /tmp/ctx
+ARG BASE
+FROM ${BASE}
+ARG DOCSPELL_VERSION
+RUN rm -rf /opt/docspell-joex
+COPY docspell-joex /opt/docspell-joex
+RUN rm /opt/docspell-joex/conf/docspell-joex.conf \
+ && echo "$DOCSPELL_VERSION" > /opt/docspell-joex/version
