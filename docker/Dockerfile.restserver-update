@@ -1,0 +1,15 @@
+# New restserver build on top of an image that already runs in production, so
+# the base system and Java stay exactly the same.
+#
+#   sbt make restserver/Universal/packageBin
+#   unzip -q modules/restserver/target/universal/docspell-restserver-<V>.zip -d /tmp/ctx
+#   mv /tmp/ctx/docspell-restserver-<V> /tmp/ctx/docspell-restserver
+#   docker build -f docker/Dockerfile.restserver-update \
+#     --build-arg BASE=<registry>/restserver:<running-version> --build-arg DOCSPELL_VERSION=<V> /tmp/ctx
+ARG BASE
+FROM ${BASE}
+ARG DOCSPELL_VERSION
+RUN rm -rf /opt/docspell-restserver
+COPY docspell-restserver /opt/docspell-restserver
+RUN rm /opt/docspell-restserver/conf/docspell-server.conf \
+ && echo "$DOCSPELL_VERSION" > /opt/docspell-restserver/version
