@@ -1,1 +1,1 @@
-ThisBuild / version := "0.46.2-dev"
+ThisBuild / version := "0.46.3-dev"
