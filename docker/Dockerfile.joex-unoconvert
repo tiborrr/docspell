@@ -1,0 +1,14 @@
+# Adds the unoconvert client to an existing joex image, so joex can send office
+# files to the separate unoserver container (see docspell/docker#44). Also stops
+# starting the old `unoconv -l` listener, which joex no longer uses.
+#
+#   docker build -f docker/Dockerfile.joex-unoconvert \
+#     --build-arg BASE=<registry>/joex:<running-version> docker
+#
+# Keep UNOSERVER_VERSION equal to the version in the unoserver container.
+ARG BASE
+FROM ${BASE}
+ARG UNOSERVER_VERSION=3.7
+RUN --mount=from=ghcr.io/astral-sh/uv:python3.14-trixie-slim,source=/usr/local/bin/uv,target=/usr/local/bin/uv \
+    uv pip install --system --break-system-packages --no-cache --no-deps "unoserver==${UNOSERVER_VERSION}"
+COPY joex-entrypoint.sh /opt/joex-entrypoint.sh
