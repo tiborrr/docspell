@@ -1,0 +1,27 @@
+# Complete joex image from a clean base, instead of on top of the previous joex
+# image: that kept every older joex build (0.4 GB each) inside the new image.
+#
+#   sbt joex/Universal/packageBin
+#   unzip -q modules/joex/target/universal/docspell-joex-<V>.zip -d /tmp/ctx
+#   mv /tmp/ctx/docspell-joex-<V> /tmp/ctx/docspell-joex
+#   cp docker/joex-entrypoint.sh /tmp/ctx
+#   docker build -f docker/Dockerfile.joex \
+#     --build-arg BASE=<registry>/joex-base:24.04-20261124 --build-arg DOCSPELL_VERSION=<V> /tmp/ctx
+#
+# joex-base holds only Ubuntu 24.04 and the system tools (ocrmypdf, ghostscript,
+# tesseract, fonts): the first 3 layers of joex:v0.46.0-dev, unchanged. So the
+# tools stay exactly the same, and servers already have those layers.
+ARG BASE
+FROM ${BASE}
+# The unoconvert client; keep equal to the version in the unoserver container.
+ARG UNOSERVER_VERSION=3.7
+RUN --mount=from=ghcr.io/astral-sh/uv:python3.14-trixie-slim,source=/usr/local/bin/uv,target=/usr/local/bin/uv \
+    uv pip install --system --break-system-packages --no-cache --no-deps "unoserver==${UNOSERVER_VERSION}"
+COPY joex-entrypoint.sh /opt/joex-entrypoint.sh
+ARG DOCSPELL_VERSION
+# Last, so a new joex build only replaces this layer. No default config file:
+# it would be used instead of the environment variables.
+COPY --exclude=conf/docspell-joex.conf docspell-joex /opt/docspell-joex
+RUN echo "$DOCSPELL_VERSION" > /opt/docspell-joex/version
+EXPOSE 7878
+ENTRYPOINT ["/opt/joex-entrypoint.sh"]
